@@ -1,0 +1,1006 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>CPA ANBIMA — Checklist de Estudos</title>
+<style>
+  @import url('https://fonts.googleapis.com/css2?family=Baloo+2:wght@500;600;700&family=Inter:wght@400;500;600;700&display=swap');
+
+  *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+
+  :root {
+    --bg: #EDF1F5;
+    --surface: #FFFFFF;
+    --surface-2: #F5F8FA;
+    --ink: #1D2939;
+    --ink-soft: #64717E;
+    --blue: #3E6FA0;
+    --blue-deep: #29506F;
+    --blue-soft: #DCE8F2;
+    --line: #DCE3EA;
+    --shadow: 0 14px 34px -14px rgba(29,41,57,0.18);
+    --radius: 16px;
+    --m1: #16a34a;
+    --m2: #2563eb;
+    --m3: #9333ea;
+    --m4: #ea580c;
+  }
+
+  body {
+    font-family: 'Inter', sans-serif;
+    background: var(--bg);
+    color: var(--ink);
+    font-size: 14px;
+    line-height: 1.5;
+    padding-bottom: 80px;
+    -webkit-font-smoothing: antialiased;
+  }
+  a { text-decoration: none; color: inherit; }
+  h1, h2, h3, .brand { font-family: 'Baloo 2', sans-serif; }
+
+  #top-bar { position: fixed; top: 0; left: 0; right: 0; height: 4px; background: var(--line); z-index: 100; }
+  #top-bar-fill {
+    height: 100%;
+    background: linear-gradient(90deg, var(--blue), var(--blue-deep));
+    transition: width .4s ease;
+    width: 0%;
+  }
+
+  .topnav {
+    max-width: 780px; margin: 4px auto 0; padding: 18px 24px 0;
+    display: flex; align-items: center; justify-content: space-between;
+  }
+  .brand { display: flex; align-items: center; gap: 8px; font-weight: 600; font-size: 0.95rem; color: var(--blue-deep); }
+  .brand-mark {
+    width: 26px; height: 26px; border-radius: 9px 9px 9px 3px;
+    background: var(--blue); display: flex; align-items: center; justify-content: center; flex-shrink: 0;
+  }
+  .brand-mark svg { width: 13px; height: 13px; }
+  .topnav .back { font-size: 12px; color: var(--ink-soft); font-weight: 600; }
+  .topnav .back:hover { color: var(--blue-deep); }
+
+  header {
+    background: var(--surface);
+    border-bottom: 1px solid var(--line);
+    padding: 22px 24px 20px;
+    box-shadow: var(--shadow);
+  }
+  header .inner { max-width: 780px; margin: 0 auto; }
+  header .meta { font-size: 11px; color: var(--ink-soft); letter-spacing: .08em; text-transform: uppercase; margin-bottom: 6px; font-weight: 600; }
+  header h1 { font-size: 22px; font-weight: 600; letter-spacing: -.3px; color: var(--ink); }
+  header .sub { color: var(--ink-soft); font-size: 13px; margin-top: 4px; }
+
+  .stats-row { display: flex; gap: 10px; margin-top: 18px; flex-wrap: wrap; }
+  .stat-pill {
+    background: var(--surface-2);
+    border: 1px solid var(--line);
+    border-radius: 99px;
+    padding: 6px 14px;
+    font-size: 12px;
+    display: flex; align-items: center; gap: 6px;
+  }
+  .stat-pill strong { font-size: 15px; font-weight: 700; }
+  .stat-pill.total strong { color: var(--blue-deep); }
+
+  .global-bar { margin-top: 14px; background: var(--surface-2); border-radius: 99px; height: 8px; overflow: hidden; }
+  .global-bar-fill {
+    height: 100%;
+    background: linear-gradient(90deg, var(--blue) 0%, var(--blue-deep) 100%);
+    border-radius: 99px;
+    transition: width .4s ease;
+    width: 0%;
+  }
+
+  /* ── RITMO / CONTAGEM REGRESSIVA ── */
+  .pace-banner {
+    margin-top: 14px;
+    background: var(--surface-2);
+    border: 1px dashed var(--line);
+    border-radius: var(--radius);
+    padding: 10px 14px;
+    display: flex; flex-wrap: wrap; align-items: center; gap: 10px;
+    justify-content: space-between;
+  }
+  .pace-info { font-size: 12px; color: var(--ink); font-weight: 600; }
+  .pace-controls { display: flex; gap: 6px; align-items: center; flex-wrap: wrap; }
+  .pace-controls input[type="date"] {
+    font-family: 'Inter', sans-serif;
+    font-size: 11.5px;
+    border: 1.5px solid var(--line);
+    border-radius: 8px;
+    padding: 5px 8px;
+    background: var(--surface);
+    color: var(--ink);
+  }
+  .btn-pace {
+    font-family: 'Inter', sans-serif;
+    font-size: 11px; font-weight: 600;
+    background: var(--blue-deep); color: #fff;
+    border: none; border-radius: 999px;
+    padding: 6px 12px;
+    cursor: pointer;
+  }
+  .btn-pace-clear { background: none; color: var(--ink-soft); border: 1.5px solid var(--line); }
+
+  .next-topic {
+    margin-top: 12px;
+    background: var(--blue-soft);
+    border: 1px solid #c3d8ea;
+    border-radius: var(--radius);
+    padding: 12px 16px;
+    display: flex;
+    align-items: flex-start;
+    gap: 12px;
+  }
+  .next-topic .badge {
+    font-size: 10px; letter-spacing: .06em; text-transform: uppercase;
+    color: #fff; background: var(--blue-deep); border-radius: 6px; padding: 3px 8px; flex-shrink: 0;
+    margin-top: 1px;
+  }
+  .next-topic .body { flex: 1; min-width: 0; }
+  .next-topic .ctx { font-size: 11px; color: var(--blue-deep); margin-bottom: 2px; font-weight: 600; }
+  .next-topic .txt { font-size: 13px; font-weight: 600; color: var(--ink); }
+  .next-topic-sep { border: none; border-top: 1px solid #c3d8ea; margin: 8px 0; }
+  .next-topic.done { background: #e6f4ea; border-color: #bfe3ca; }
+  .next-topic.done .badge { background: #16a34a; }
+  .next-topic.done .txt { color: #16a34a; }
+
+  .header-actions { margin-top: 14px; display: flex; gap: 8px; align-items: center; flex-wrap: wrap; }
+  .btn-reset, .btn-expand-all, .btn-test-email {
+    font-family: 'Inter', sans-serif;
+    font-size: 11px; font-weight: 600;
+    background: none;
+    border: 1.5px solid var(--line);
+    border-radius: 999px;
+    padding: 6px 14px;
+    cursor: pointer;
+    transition: all .15s;
+    color: var(--ink-soft);
+  }
+  .btn-reset:hover { background: #fbe9e9; border-color: #e5a3a3; color: #c0392b; }
+  .btn-expand-all:hover { background: var(--surface-2); border-color: var(--blue); color: var(--blue-deep); }
+  .btn-test-email { color: var(--blue-deep); border-color: var(--blue-soft); }
+  .btn-test-email:hover { background: var(--blue-soft); }
+  .btn-test-email:disabled { opacity: .5; cursor: default; }
+
+  main { max-width: 780px; margin: 28px auto; padding: 0 16px; }
+
+  .module {
+    background: var(--surface);
+    border-radius: var(--radius);
+    border: 1px solid var(--line);
+    box-shadow: var(--shadow);
+    margin-bottom: 20px;
+    overflow: hidden;
+  }
+
+  .module-header {
+    display: flex; align-items: center; gap: 14px;
+    padding: 16px 20px;
+    cursor: pointer;
+    user-select: none;
+    transition: background .15s;
+  }
+  .module-header:hover { background: var(--surface-2); }
+
+  .mod-badge {
+    width: 36px; height: 36px; border-radius: 10px 10px 10px 3px;
+    display: flex; align-items: center; justify-content: center;
+    font-family: 'Baloo 2', sans-serif;
+    font-weight: 700; font-size: 13px; color: #fff;
+    flex-shrink: 0;
+  }
+  .module-info { flex: 1; min-width: 0; }
+  .module-title { font-weight: 600; font-size: 14px; color: var(--ink); }
+  .module-meta { display: flex; align-items: center; gap: 10px; margin-top: 5px; }
+  .mod-progress-bar { flex: 1; height: 5px; background: var(--surface-2); border-radius: 99px; overflow: hidden; min-width: 80px; }
+  .mod-progress-fill { height: 100%; border-radius: 99px; transition: width .4s ease; width: 0%; }
+  .mod-pct { font-size: 11px; color: var(--ink-soft); white-space: nowrap; }
+  .mod-weight { font-size: 10px; border-radius: 99px; padding: 2px 8px; font-weight: 700; letter-spacing: .03em; white-space: nowrap; }
+  .chevron { color: var(--ink-soft); font-size: 12px; transition: transform .2s; flex-shrink: 0; }
+  .module.open .chevron { transform: rotate(180deg); }
+
+  .module-body { display: none; border-top: 1px solid var(--line); }
+  .module.open .module-body { display: block; }
+
+  .tab-bar {
+    display: flex; gap: 6px;
+    padding: 12px 20px 0;
+    background: var(--surface-2);
+    flex-wrap: wrap;
+  }
+  .tab-btn {
+    font-family: 'Inter', sans-serif;
+    font-size: 11.5px; font-weight: 600;
+    background: transparent;
+    border: none;
+    border-radius: 999px 999px 0 0;
+    padding: 8px 16px;
+    cursor: pointer;
+    color: var(--ink-soft);
+    transition: all .15s;
+  }
+  .tab-btn:hover { color: var(--blue-deep); }
+  .tab-btn.active { background: var(--surface); color: var(--blue-deep); }
+  .tab-panel { display: none; }
+  .tab-panel.active { display: block; }
+
+  .resumo-content { padding: 18px 20px 22px; font-size: 13px; color: var(--ink); line-height: 1.65; }
+  .resumo-content p { margin-bottom: 12px; }
+  .resumo-content strong { color: var(--blue-deep); }
+
+  .group { border-bottom: 1px solid var(--line); }
+  .group:last-child { border-bottom: none; }
+
+  .group-header {
+    display: flex; align-items: center; gap: 10px;
+    padding: 10px 20px;
+    cursor: pointer;
+    background: var(--surface-2);
+    transition: background .15s;
+    user-select: none;
+  }
+  .group-header:hover { background: var(--blue-soft); }
+  .group-label { flex: 1; font-size: 12px; font-weight: 600; color: var(--ink); letter-spacing: .01em; }
+  .group-num { font-size: 10px; color: var(--ink-soft); font-family: monospace; white-space: nowrap; }
+  .group-count { font-size: 10px; color: var(--ink-soft); white-space: nowrap; }
+  .group-chevron { font-size: 10px; color: var(--ink-soft); transition: transform .2s; flex-shrink: 0; }
+  .group.open .group-chevron { transform: rotate(180deg); }
+  .group-items { display: none; }
+  .group.open .group-items { display: block; }
+
+  .item {
+    display: flex; align-items: flex-start; gap: 10px;
+    padding: 8px 20px;
+    border-top: 1px solid var(--surface-2);
+    transition: background .1s;
+    cursor: pointer;
+  }
+  .item:hover { background: var(--surface-2); }
+  .item.sub { padding-left: 40px; }
+  .item.subsub { padding-left: 60px; }
+  .item.next { background: var(--blue-soft); }
+
+  .item input[type="checkbox"] { margin-top: 2px; width: 15px; height: 15px; flex-shrink: 0; cursor: pointer; accent-color: currentColor; }
+  .item-text { font-size: 13px; color: var(--ink); line-height: 1.5; flex: 1; transition: color .15s; }
+  .item-num { font-size: 10px; color: #b9c2cc; font-family: monospace; white-space: nowrap; padding-top: 2px; }
+  .item.checked .item-text { color: #9aa5b1; text-decoration: line-through; }
+
+  .m1 .item input { accent-color: var(--m1); }
+  .m2 .item input { accent-color: var(--m2); }
+  .m3 .item input { accent-color: var(--m3); }
+  .m4 .item input { accent-color: var(--m4); }
+
+  .extra-panel { padding: 16px 20px 20px; }
+  .extra-list { display: flex; flex-direction: column; gap: 10px; margin-bottom: 16px; }
+  .extra-empty { font-size: 12.5px; color: var(--ink-soft); background: var(--surface-2); border-radius: 10px; padding: 14px 16px; }
+  .extra-item {
+    border: 1px solid var(--line);
+    border-radius: 12px;
+    padding: 12px 14px;
+    display: flex; gap: 10px; align-items: flex-start;
+  }
+  .extra-item .row-icon-sm {
+    width: 28px; height: 28px; border-radius: 8px; flex-shrink: 0;
+    background: var(--blue-soft); color: var(--blue-deep);
+    display: flex; align-items: center; justify-content: center;
+  }
+  .extra-item .row-icon-sm svg { width: 14px; height: 14px; }
+  .extra-item .extra-body { flex: 1; min-width: 0; }
+  .extra-item .extra-title { font-size: 13px; font-weight: 600; color: var(--ink); }
+  .extra-item .extra-title a { color: var(--blue-deep); text-decoration: underline; }
+  .extra-item .extra-note { font-size: 12px; color: var(--ink-soft); margin-top: 3px; }
+  .extra-item .extra-meta { font-size: 10.5px; color: #9aa5b1; margin-top: 6px; }
+  .extra-item .extra-answer {
+    font-size: 12px; color: var(--ink); margin-top: 8px;
+    background: var(--surface-2); border-radius: 8px; padding: 8px 10px;
+    display: none;
+  }
+  .extra-item.open .extra-answer { display: block; }
+  .extra-item .extra-toggle { font-size: 11px; color: var(--blue-deep); font-weight: 600; cursor: pointer; margin-top: 6px; display: inline-block; }
+  .extra-actions { display: flex; flex-direction: column; gap: 4px; flex-shrink: 0; }
+  .extra-actions button {
+    background: none; border: none; color: var(--ink-soft); cursor: pointer; font-size: 13px; padding: 2px 4px;
+  }
+  .extra-actions .btn-del:hover { color: #c0392b; }
+  .extra-actions .btn-edit:hover { color: var(--blue-deep); }
+
+  .extra-edit-form { margin-top: 10px; display: flex; flex-direction: column; gap: 6px; }
+  .extra-edit-form input, .extra-edit-form textarea {
+    font-family: 'Inter', sans-serif;
+    font-size: 12.5px;
+    border: 1.5px solid var(--line);
+    border-radius: 8px;
+    padding: 7px 9px;
+    background: var(--surface);
+    color: var(--ink);
+  }
+  .extra-edit-form textarea { min-height: 42px; resize: vertical; }
+  .edit-actions { display: flex; gap: 6px; }
+  .btn-save-edit, .btn-cancel-edit {
+    font-family: 'Inter', sans-serif;
+    font-size: 11.5px; font-weight: 600;
+    border-radius: 999px; padding: 6px 14px; cursor: pointer;
+  }
+  .btn-save-edit { background: var(--blue-deep); color: #fff; border: none; }
+  .btn-cancel-edit { background: none; color: var(--ink-soft); border: 1.5px solid var(--line); }
+  .edit-error { font-size: 11px; color: #c0392b; }
+
+  .extra-form { border-top: 1px dashed var(--line); padding-top: 14px; display: flex; flex-direction: column; gap: 8px; }
+  .extra-form .form-row { display: flex; gap: 8px; flex-wrap: wrap; }
+  .extra-form input, .extra-form textarea {
+    font-family: 'Inter', sans-serif;
+    font-size: 12.5px;
+    border: 1.5px solid var(--line);
+    border-radius: 8px;
+    padding: 8px 10px;
+    flex: 1;
+    min-width: 140px;
+    background: var(--surface);
+    color: var(--ink);
+  }
+  .extra-form input:focus, .extra-form textarea:focus { outline: none; border-color: var(--blue); }
+  .extra-form textarea { resize: vertical; min-height: 46px; width: 100%; }
+  .extra-form .form-hint { font-size: 10.5px; color: var(--ink-soft); }
+  .extra-form .btn-add {
+    align-self: flex-start;
+    font-family: 'Inter', sans-serif;
+    font-size: 12px; font-weight: 600;
+    background: var(--blue-deep); color: #fff;
+    border: none; border-radius: 999px;
+    padding: 8px 18px;
+    cursor: pointer;
+    transition: transform .15s;
+  }
+  .extra-form .btn-add:hover { transform: translateY(-1px); }
+  .extra-form .btn-add:disabled { opacity: .6; cursor: default; transform: none; }
+  .extra-form .form-error { font-size: 11px; color: #c0392b; }
+
+  footer { text-align: center; padding: 32px 16px 0; font-size: 11px; color: var(--ink-soft); }
+
+  @media (max-width: 600px) {
+    header { padding: 20px 16px 16px; }
+    .module-header { padding: 14px 16px; }
+    .group-header { padding: 10px 16px; }
+    .item { padding: 8px 16px; }
+    .item.sub { padding-left: 32px; }
+    .item.subsub { padding-left: 48px; }
+    .tab-bar, .extra-panel, .resumo-content { padding-left: 16px; padding-right: 16px; }
+  }
+</style>
+</head>
+<body>
+
+<div id="top-bar"><div id="top-bar-fill"></div></div>
+
+<div class="topnav">
+  <span class="brand">
+    <span class="brand-mark"><svg viewBox="0 0 24 24" fill="none"><path d="M5 12.5L9.5 17L19 6.5" stroke="white" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/></svg></span>
+    Checklists de Estudo
+  </span>
+  <a href="/" class="back">← Página inicial</a>
+</div>
+
+<header>
+  <div class="inner">
+    <div class="meta">ANBIMA · Vigência 01/01/2026 · Versão unificada</div>
+    <h1>CPA — Checklist de Estudos</h1>
+    <div class="sub">Certificado Profissional Anbima · Programa Detalhado Completo</div>
+
+    <div class="stats-row">
+      <div class="stat-pill total"><strong id="pct-total">0%</strong> concluído</div>
+      <div class="stat-pill"><strong id="cnt-done">0</strong> / <strong id="cnt-total">0</strong> tópicos</div>
+      <div class="stat-pill" style="color:var(--m1)"><strong id="pct-m1">0%</strong> Módulo 1</div>
+      <div class="stat-pill" style="color:var(--m2)"><strong id="pct-m2">0%</strong> Módulo 2</div>
+      <div class="stat-pill" style="color:var(--m3)"><strong id="pct-m3">0%</strong> Módulo 3</div>
+      <div class="stat-pill" style="color:var(--m4)"><strong id="pct-m4">0%</strong> Módulo 4</div>
+    </div>
+
+    <div class="global-bar"><div class="global-bar-fill" id="global-fill"></div></div>
+
+    <div class="pace-banner">
+      <div class="pace-info" id="pace-info">Carregando ritmo...</div>
+      <div class="pace-controls">
+        <input type="date" id="exam-date-input">
+        <button class="btn-pace" onclick="saveExamDate()">Salvar data da prova</button>
+        <button class="btn-pace btn-pace-clear" id="btn-clear-date" onclick="clearExamDate()" style="display:none">Remover data</button>
+      </div>
+    </div>
+
+    <div class="next-topic" id="next-topic-banner">
+      <span class="badge" id="next-topic-badge">Hoje no e-mail</span>
+      <div class="body" id="next-topic-body">Carregando...</div>
+    </div>
+
+    <div class="header-actions">
+      <button class="btn-expand-all" onclick="toggleAll()">Expandir / Recolher tudo</button>
+      <button class="btn-reset" onclick="resetAll()">Zerar progresso</button>
+      <button class="btn-test-email" id="btn-test-email" onclick="sendTestEmail()">Enviar e-mail de teste agora</button>
+    </div>
+  </div>
+</header>
+
+<main id="main"></main>
+
+<footer>
+  Programa detalhado CPA · Anbima · Vigência 01/01/2026 · Progresso salvo no servidor · E-mail diário do próximo tópico
+</footer>
+
+<script>
+const modules = {{ topics_json|safe }};
+let checked = {{ progress_json|safe }};
+const extraCache = { materials: {}, questoes: {} };
+const resumoCache = {};
+
+const ICON_DOC = `<svg viewBox="0 0 24 24" fill="none"><path d="M4 6H20M4 12H14M4 18H17" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg>`;
+const ICON_Q = `<svg viewBox="0 0 24 24" fill="none"><path d="M9.5 9a2.5 2.5 0 1 1 3.5 2.3c-.9.4-1.5 1-1.5 2.2M12 17h.01" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>`;
+
+function escapeHtml(s) {
+  return (s || "").replace(/[&<>"']/g, c => ({ "&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;" }[c]));
+}
+
+// ─── PROGRESSO / RITMO / PRÓXIMO TÓPICO ───────────────────────────────────
+
+async function toggleItem(id, isChecked) {
+  checked[id] = isChecked;
+  try {
+    await fetch("/api/progress/toggle", {
+      method: "POST",
+      headers: { "Content-Type": "application/json" },
+      body: JSON.stringify({ id, checked: isChecked }),
+    });
+  } catch (e) { console.error("Falha ao salvar progresso:", e); }
+  updateStats();
+  refreshPaceAndNext();
+}
+
+async function resetAll() {
+  if (!confirm("Zerar todo o progresso? Esta ação não pode ser desfeita.")) return;
+  checked = {};
+  try { await fetch("/api/progress/reset", { method: "POST" }); }
+  catch (e) { console.error("Falha ao zerar progresso:", e); }
+  document.querySelectorAll(".item").forEach(row => {
+    row.classList.remove("checked");
+    const cb = row.querySelector("input");
+    if (cb) cb.checked = false;
+  });
+  updateStats();
+  refreshPaceAndNext();
+}
+
+async function sendTestEmail() {
+  const btn = document.getElementById("btn-test-email");
+  btn.disabled = true;
+  const original = btn.textContent;
+  btn.textContent = "Enviando...";
+  try {
+    const res = await fetch("/api/send-test-email", { method: "POST" });
+    const data = await res.json();
+    btn.textContent = data.ok ? "Enviado ✓" : "Erro — veja o console";
+    if (!data.ok) console.error(data.error);
+  } catch (e) {
+    btn.textContent = "Erro — veja o console";
+    console.error(e);
+  }
+  setTimeout(() => { btn.disabled = false; btn.textContent = original; }, 2500);
+}
+
+function renderPaceBanner(pace) {
+  const info = document.getElementById("pace-info");
+  const dateInput = document.getElementById("exam-date-input");
+  const clearBtn = document.getElementById("btn-clear-date");
+
+  if (pace.exam_date) {
+    dateInput.value = pace.exam_date;
+    clearBtn.style.display = "inline-block";
+  } else {
+    clearBtn.style.display = "none";
+  }
+
+  if (!pace.exam_date) {
+    info.textContent = "Defina a data da prova pra calcular seu ritmo diário ideal →";
+    return;
+  }
+  if (pace.status === "concluido") {
+    info.textContent = "Checklist zerado! 🎉 Hora de revisar e fazer simulados.";
+  } else if (pace.status === "atrasado") {
+    info.textContent = `⚠️ A data marcada já passou há ${Math.abs(pace.remaining_days)} dia(s) — ainda restam ${pace.remaining_items} tópicos.`;
+  } else if (pace.status === "hoje_e_a_prova") {
+    info.textContent = `⚠️ A prova é praticamente hoje — restam ${pace.remaining_items} tópicos.`;
+  } else {
+    info.textContent = `Faltam ${pace.remaining_days} dia(s) pra prova · ritmo necessário: ${pace.daily_target} tópico(s)/dia`;
+  }
+}
+
+async function saveExamDate() {
+  const val = document.getElementById("exam-date-input").value;
+  if (!val) return;
+  try {
+    const res = await fetch("/api/config", {
+      method: "POST",
+      headers: { "Content-Type": "application/json" },
+      body: JSON.stringify({ exam_date: val }),
+    });
+    const data = await res.json();
+    renderPaceBanner(data.pace);
+    refreshPaceAndNext();
+  } catch (e) { console.error(e); }
+}
+
+async function clearExamDate() {
+  try {
+    const res = await fetch("/api/config", {
+      method: "POST",
+      headers: { "Content-Type": "application/json" },
+      body: JSON.stringify({ exam_date: null }),
+    });
+    const data = await res.json();
+    renderPaceBanner(data.pace);
+    refreshPaceAndNext();
+  } catch (e) { console.error(e); }
+}
+
+function renderNextTopicBanner(topics) {
+  document.querySelectorAll(".item.next").forEach(el => el.classList.remove("next"));
+  const banner = document.getElementById("next-topic-banner");
+  const badge = document.getElementById("next-topic-badge");
+  const body = document.getElementById("next-topic-body");
+
+  if (!topics.length) {
+    banner.classList.add("done");
+    badge.textContent = "Hoje no e-mail";
+    body.innerHTML = `<div class="ctx">Programa completo</div><div class="txt">Todos os tópicos concluídos 🎉</div>`;
+    return;
+  }
+
+  banner.classList.remove("done");
+  badge.textContent = topics.length > 1 ? `Hoje no e-mail (${topics.length})` : "Hoje no e-mail";
+  body.innerHTML = topics
+    .map(t => `
+      <div class="ctx">${escapeHtml(t.module_label)} · ${escapeHtml(t.group_num)} · ${escapeHtml(t.group_label)}</div>
+      <div class="txt">${escapeHtml(t.text)}</div>`)
+    .join('<hr class="next-topic-sep">');
+
+  topics.forEach(t => {
+    const row = document.querySelector(`[data-item-id="${t.id}"]`);
+    if (row) row.classList.add("next");
+  });
+}
+
+async function refreshPaceAndNext() {
+  try {
+    const res = await fetch("/api/next-topics");
+    const data = await res.json();
+    renderPaceBanner(data.pace);
+    renderNextTopicBanner(data.next_topics);
+  } catch (e) { console.error(e); }
+}
+
+// ─── BUILD DOM: MÓDULOS ──────────────────────────────────────────────────────
+
+function buildAll() {
+  const main = document.getElementById("main");
+  main.innerHTML = "";
+  modules.forEach(mod => {
+    const el = buildModule(mod);
+    main.appendChild(el);
+    if (mod.id === "m1") el.classList.add("open");
+  });
+}
+
+function buildModule(mod) {
+  const allItems = mod.groups.flatMap(g => g.items);
+  const total = allItems.length;
+
+  const div = document.createElement("div");
+  div.className = `module m${mod.id.slice(1)}`;
+  div.dataset.modId = mod.id;
+
+  const hdr = document.createElement("div");
+  hdr.className = "module-header";
+  hdr.innerHTML = `
+    <div class="mod-badge" style="background:${mod.color}">${mod.id.slice(1)}</div>
+    <div class="module-info">
+      <div class="module-title">${mod.label}</div>
+      <div class="module-meta">
+        <div class="mod-progress-bar"><div class="mod-progress-fill" id="${mod.id}-fill" style="background:${mod.color}"></div></div>
+        <span class="mod-pct" id="${mod.id}-pct">0 / ${total}</span>
+        <span class="mod-weight" style="background:${mod.color}18;color:${mod.color}">Peso ${mod.weight}</span>
+      </div>
+    </div>
+    <span class="chevron">▾</span>`;
+  hdr.addEventListener("click", () => div.classList.toggle("open"));
+
+  const tabBar = document.createElement("div");
+  tabBar.className = "tab-bar";
+  tabBar.innerHTML = `
+    <button class="tab-btn active" data-tab="topicos">Tópicos</button>
+    <button class="tab-btn" data-tab="resumo">Resumo</button>
+    <button class="tab-btn" data-tab="materiais">Materiais</button>
+    <button class="tab-btn" data-tab="questoes">Questões</button>`;
+
+  const body = document.createElement("div");
+  body.className = "module-body";
+
+  const panelTopicos = document.createElement("div");
+  panelTopicos.className = "tab-panel active";
+  panelTopicos.dataset.panel = "topicos";
+  mod.groups.forEach(group => panelTopicos.appendChild(buildGroup(group)));
+
+  const panelResumo = document.createElement("div");
+  panelResumo.className = "tab-panel";
+  panelResumo.dataset.panel = "resumo";
+  panelResumo.innerHTML = `<div class="resumo-content" data-resumo>Carregando...</div>`;
+
+  const panelMateriais = document.createElement("div");
+  panelMateriais.className = "tab-panel";
+  panelMateriais.dataset.panel = "materiais";
+  panelMateriais.appendChild(buildExtraPanel(mod.id, "materials"));
+
+  const panelQuestoes = document.createElement("div");
+  panelQuestoes.className = "tab-panel";
+  panelQuestoes.dataset.panel = "questoes";
+  panelQuestoes.appendChild(buildExtraPanel(mod.id, "questoes"));
+
+  const panels = [panelTopicos, panelResumo, panelMateriais, panelQuestoes];
+
+  tabBar.querySelectorAll(".tab-btn").forEach(btn => {
+    btn.addEventListener("click", e => {
+      e.stopPropagation();
+      tabBar.querySelectorAll(".tab-btn").forEach(b => b.classList.remove("active"));
+      btn.classList.add("active");
+      const target = btn.dataset.tab;
+      panels.forEach(p => p.classList.toggle("active", p.dataset.panel === target));
+      if (target === "resumo") loadResumo(mod.id, panelResumo);
+      if (target === "materiais") loadExtras(mod.id, "materials", panelMateriais);
+      if (target === "questoes") loadExtras(mod.id, "questoes", panelQuestoes);
+    });
+  });
+
+  panels.forEach(p => body.appendChild(p));
+
+  div.appendChild(hdr);
+  div.appendChild(tabBar);
+  div.appendChild(body);
+  return div;
+}
+
+function buildGroup(group) {
+  const allIds = group.items.map(i => i.id);
+  const div = document.createElement("div");
+  div.className = "group open";
+
+  const done = allIds.filter(id => checked[id]).length;
+
+  const ghdr = document.createElement("div");
+  ghdr.className = "group-header";
+  ghdr.innerHTML = `
+    <span class="group-num">${group.num}</span>
+    <span class="group-label">${group.label}</span>
+    <span class="group-count" id="grp-${allIds[0]}-cnt">${done}/${allIds.length}</span>
+    <span class="group-chevron">▾</span>`;
+  ghdr.addEventListener("click", () => div.classList.toggle("open"));
+
+  const items = document.createElement("div");
+  items.className = "group-items";
+
+  group.items.forEach(item => {
+    const row = document.createElement("div");
+    const indentClass = item.indent === 2 ? "item subsub" : item.indent === 1 ? "item sub" : "item";
+    row.className = indentClass + (checked[item.id] ? " checked" : "");
+    row.dataset.itemId = item.id;
+    row.innerHTML = `
+      <input type="checkbox" id="cb-${item.id}" ${checked[item.id] ? "checked" : ""}>
+      <label class="item-text" for="cb-${item.id}">${item.text}</label>
+      <span class="item-num">${item.id}</span>`;
+    row.querySelector("input").addEventListener("change", e => {
+      row.classList.toggle("checked", e.target.checked);
+      toggleItem(item.id, e.target.checked);
+    });
+    items.appendChild(row);
+  });
+
+  div.appendChild(ghdr);
+  div.appendChild(items);
+  return div;
+}
+
+// ─── RESUMO POR MÓDULO ────────────────────────────────────────────────────
+
+async function loadResumo(moduleId, panelWrapper) {
+  const container = panelWrapper.querySelector("[data-resumo]");
+  if (resumoCache[moduleId]) { container.innerHTML = resumoCache[moduleId]; return; }
+  try {
+    const res = await fetch(`/api/resumo/${moduleId}`);
+    const data = await res.json();
+    resumoCache[moduleId] = data.html;
+    container.innerHTML = data.html;
+  } catch (err) {
+    container.innerHTML = "<p>Não foi possível carregar o resumo.</p>";
+    console.error(err);
+  }
+}
+
+// ─── MATERIAIS / QUESTÕES (com autor + PIN) ──────────────────────────────
+
+function buildExtraPanel(moduleId, kind) {
+  const panel = document.createElement("div");
+  panel.className = "extra-panel";
+  panel.innerHTML = `
+    <div class="extra-list" data-list></div>
+    <form class="extra-form" data-form>
+      ${kind === "materials" ? `
+        <div class="form-row">
+          <input type="text" placeholder="Título do material" data-field="title" required>
+          <input type="url" placeholder="Link (opcional)" data-field="url">
+        </div>
+        <textarea placeholder="Nota (opcional)" data-field="note"></textarea>
+      ` : `
+        <textarea placeholder="Pergunta" data-field="question" required></textarea>
+        <textarea placeholder="Resposta (opcional, fica escondida até clicar)" data-field="answer"></textarea>
+        <input type="url" placeholder="Link da fonte (opcional)" data-field="url">
+      `}
+      <div class="form-row">
+        <input type="text" placeholder="Seu nome/apelido" data-field="author" required>
+        <input type="password" placeholder="Crie um PIN (mín. 4 dígitos)" data-field="pin" minlength="4" required>
+      </div>
+      <div class="form-hint">O PIN é só seu — precisa dele de novo pra editar ou apagar este item depois.</div>
+      <div class="form-error" data-form-error></div>
+      <button type="submit" class="btn-add">${kind === "materials" ? "Adicionar material" : "Adicionar questão"}</button>
+    </form>`;
+
+  const form = panel.querySelector("[data-form]");
+  form.addEventListener("submit", async e => {
+    e.preventDefault();
+    const btn = form.querySelector(".btn-add");
+    const errorEl = form.querySelector("[data-form-error]");
+    errorEl.textContent = "";
+    const fields = {};
+    form.querySelectorAll("[data-field]").forEach(el => { fields[el.dataset.field] = el.value; });
+
+    btn.disabled = true;
+    try {
+      const res = await fetch(`/api/${kind}/${moduleId}`, {
+        method: "POST",
+        headers: { "Content-Type": "application/json" },
+        body: JSON.stringify(fields),
+      });
+      const data = await res.json();
+      if (!res.ok) {
+        errorEl.textContent = data.error || "Não foi possível adicionar.";
+      } else if (data.items) {
+        extraCache[kind][moduleId] = data.items;
+        renderExtraList(panel, kind, moduleId, data.items);
+        form.querySelectorAll("[data-field]").forEach(el => {
+          if (el.dataset.field !== "author" && el.dataset.field !== "pin") el.value = "";
+        });
+      }
+    } catch (err) {
+      errorEl.textContent = "Erro de conexão.";
+      console.error(err);
+    }
+    btn.disabled = false;
+  });
+
+  return panel;
+}
+
+async function loadExtras(moduleId, kind, panelWrapper) {
+  const panel = panelWrapper.querySelector(".extra-panel");
+  if (extraCache[kind][moduleId]) {
+    renderExtraList(panel, kind, moduleId, extraCache[kind][moduleId]);
+    return;
+  }
+  const list = panel.querySelector("[data-list]");
+  list.innerHTML = `<div class="extra-empty">Carregando...</div>`;
+  try {
+    const res = await fetch(`/api/${kind}/${moduleId}`);
+    const data = await res.json();
+    extraCache[kind][moduleId] = data.items || [];
+    renderExtraList(panel, kind, moduleId, extraCache[kind][moduleId]);
+  } catch (err) {
+    list.innerHTML = `<div class="extra-empty">Não foi possível carregar. Tente de novo.</div>`;
+    console.error(err);
+  }
+}
+
+function buildEditFields(kind, item) {
+  if (kind === "materials") {
+    return `
+      <input type="text" value="${escapeHtml(item.title)}" data-ef="title" placeholder="Título">
+      <input type="text" value="${escapeHtml(item.url)}" data-ef="url" placeholder="Link">
+      <textarea data-ef="note" placeholder="Nota">${escapeHtml(item.note)}</textarea>
+      <input type="password" placeholder="Seu PIN" data-ef="pin">
+      <div class="edit-actions">
+        <button type="button" class="btn-save-edit">Salvar</button>
+        <button type="button" class="btn-cancel-edit">Cancelar</button>
+      </div>
+      <div class="edit-error" data-ef-error></div>`;
+  }
+  return `
+    <textarea data-ef="question" placeholder="Pergunta">${escapeHtml(item.question)}</textarea>
+    <textarea data-ef="answer" placeholder="Resposta">${escapeHtml(item.answer)}</textarea>
+    <input type="text" value="${escapeHtml(item.url)}" data-ef="url" placeholder="Link">
+    <input type="password" placeholder="Seu PIN" data-ef="pin">
+    <div class="edit-actions">
+      <button type="button" class="btn-save-edit">Salvar</button>
+      <button type="button" class="btn-cancel-edit">Cancelar</button>
+    </div>
+    <div class="edit-error" data-ef-error></div>`;
+}
+
+function attachRowActions(row, kind, moduleId, item, panel) {
+  const editBtn = row.querySelector(".btn-edit");
+  const editContainer = row.querySelector("[data-edit-form]");
+
+  editBtn.addEventListener("click", () => {
+    const isOpen = editContainer.style.display === "block";
+    if (isOpen) {
+      editContainer.style.display = "none";
+      editContainer.innerHTML = "";
+      return;
+    }
+    editContainer.style.display = "block";
+    editContainer.innerHTML = buildEditFields(kind, item);
+
+    editContainer.querySelector(".btn-cancel-edit").addEventListener("click", () => {
+      editContainer.style.display = "none";
+      editContainer.innerHTML = "";
+    });
+
+    editContainer.querySelector(".btn-save-edit").addEventListener("click", async () => {
+      const fields = {};
+      editContainer.querySelectorAll("[data-ef]").forEach(el => { fields[el.dataset.ef] = el.value; });
+      const pin = fields.pin;
+      delete fields.pin;
+      try {
+        const res = await fetch(`/api/${kind}/${moduleId}/${item.id}`, {
+          method: "PUT",
+          headers: { "Content-Type": "application/json" },
+          body: JSON.stringify({ ...fields, pin }),
+        });
+        const data = await res.json();
+        if (!res.ok) {
+          editContainer.querySelector("[data-ef-error]").textContent = data.error || "Erro ao salvar.";
+          return;
+        }
+        extraCache[kind][moduleId] = data.items;
+        renderExtraList(panel, kind, moduleId, data.items);
+      } catch (err) {
+        editContainer.querySelector("[data-ef-error]").textContent = "Erro de conexão.";
+        console.error(err);
+      }
+    });
+  });
+
+  row.querySelector(".btn-del").addEventListener("click", async () => {
+    const pin = window.prompt("Digite o PIN de quem criou este item pra confirmar a remoção:");
+    if (pin === null) return;
+    try {
+      const res = await fetch(`/api/${kind}/${moduleId}/${item.id}?pin=${encodeURIComponent(pin)}`, { method: "DELETE" });
+      const data = await res.json();
+      if (!res.ok) {
+        alert(data.error || "Não foi possível remover (PIN incorreto?).");
+        return;
+      }
+      extraCache[kind][moduleId] = data.items;
+      renderExtraList(panel, kind, moduleId, data.items);
+    } catch (err) { console.error(err); }
+  });
+}
+
+function renderExtraList(panel, kind, moduleId, items) {
+  const list = panel.querySelector("[data-list]");
+  if (!items.length) {
+    const label = kind === "materials" ? "Nenhum material ainda." : "Nenhuma questão ainda.";
+    list.innerHTML = `<div class="extra-empty">${label}</div>`;
+    return;
+  }
+  list.innerHTML = "";
+  items.forEach(item => {
+    const row = document.createElement("div");
+    row.className = "extra-item";
+    const authorLine = `<div class="extra-meta">adicionado por ${escapeHtml(item.author || "anônimo")}</div>`;
+
+    if (kind === "materials") {
+      const titleHtml = item.url
+        ? `<a href="${escapeHtml(item.url)}" target="_blank" rel="noopener">${escapeHtml(item.title)}</a>`
+        : escapeHtml(item.title);
+      row.innerHTML = `
+        <span class="row-icon-sm">${ICON_DOC}</span>
+        <div class="extra-body">
+          <div class="extra-title">${titleHtml}</div>
+          ${item.note ? `<div class="extra-note">${escapeHtml(item.note)}</div>` : ""}
+          ${authorLine}
+          <div class="extra-edit-form" data-edit-form style="display:none"></div>
+        </div>
+        <div class="extra-actions">
+          <button type="button" class="btn-edit" title="Editar">✎</button>
+          <button type="button" class="btn-del" title="Remover">✕</button>
+        </div>`;
+    } else {
+      row.innerHTML = `
+        <span class="row-icon-sm">${ICON_Q}</span>
+        <div class="extra-body">
+          <div class="extra-title">${escapeHtml(item.question)}</div>
+          ${(item.answer || item.url) ? `<span class="extra-toggle">Ver resposta</span>` : ""}
+          <div class="extra-answer">
+            ${item.answer ? escapeHtml(item.answer) : ""}
+            ${item.url ? `<div><a href="${escapeHtml(item.url)}" target="_blank" rel="noopener">Fonte</a></div>` : ""}
+          </div>
+          ${authorLine}
+          <div class="extra-edit-form" data-edit-form style="display:none"></div>
+        </div>
+        <div class="extra-actions">
+          <button type="button" class="btn-edit" title="Editar">✎</button>
+          <button type="button" class="btn-del" title="Remover">✕</button>
+        </div>`;
+      const toggle = row.querySelector(".extra-toggle");
+      if (toggle) toggle.addEventListener("click", () => {
+        row.classList.toggle("open");
+        toggle.textContent = row.classList.contains("open") ? "Ocultar resposta" : "Ver resposta";
+      });
+    }
+
+    attachRowActions(row, kind, moduleId, item, panel);
+    list.appendChild(row);
+  });
+}
+
+// ─── STATS ───────────────────────────────────────────────────────────────────
+
+function updateStats() {
+  const allItems = modules.flatMap(m => m.groups.flatMap(g => g.items));
+  const total = allItems.length;
+  const done = allItems.filter(i => checked[i.id]).length;
+  const pct = total ? Math.round(done / total * 100) : 0;
+
+  document.getElementById("cnt-done").textContent = done;
+  document.getElementById("cnt-total").textContent = total;
+  document.getElementById("pct-total").textContent = pct + "%";
+  document.getElementById("global-fill").style.width = pct + "%";
+  document.getElementById("top-bar-fill").style.width = pct + "%";
+
+  modules.forEach(mod => {
+    const items = mod.groups.flatMap(g => g.items);
+    const mt = items.length;
+    const md = items.filter(i => checked[i.id]).length;
+    const mp = mt ? Math.round(md / mt * 100) : 0;
+    const fillEl = document.getElementById(`${mod.id}-fill`);
+    const pctEl = document.getElementById(`${mod.id}-pct`);
+    if (fillEl) fillEl.style.width = mp + "%";
+    if (pctEl) pctEl.textContent = `${md} / ${mt}`;
+    const statEl = document.getElementById(`pct-${mod.id}`);
+    if (statEl) statEl.textContent = mp + "%";
+  });
+
+  modules.forEach(mod => {
+    mod.groups.forEach(group => {
+      const firstId = group.items[0]?.id;
+      if (!firstId) return;
+      const el = document.getElementById(`grp-${firstId}-cnt`);
+      if (!el) return;
+      const done = group.items.filter(i => checked[i.id]).length;
+      el.textContent = `${done}/${group.items.length}`;
+    });
+  });
+}
+
+// ─── GLOBAL ACTIONS ──────────────────────────────────────────────────────────
+
+let allExpanded = true;
+function toggleAll() {
+  allExpanded = !allExpanded;
+  document.querySelectorAll(".module").forEach(m => m.classList.toggle("open", allExpanded));
+  document.querySelectorAll(".group").forEach(g => g.classList.toggle("open", allExpanded));
+}
+
+// ─── INIT ────────────────────────────────────────────────────────────────────
+
+buildAll();
+updateStats();
+refreshPaceAndNext();
+</script>
+</body>
+</html>

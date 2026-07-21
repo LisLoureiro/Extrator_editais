@@ -1,0 +1,91 @@
+{
+  "m1": [
+    {
+      "id": "81c2c3a7",
+      "question": "Caderno de Questões oficial da CPA (Anbima) — Módulo 1 — Estrutura e Dinâmica do SFN",
+      "answer": "Documento oficial com 49 questões contextualizadas de múltipla escolha, com gabarito comentado, organizadas pelos códigos do Programa Detalhado (ex.: 1.1.2, 2.1.1.4.1). Direto da fonte regulatória, sem cadastro.",
+      "url": "https://www.anbima.com.br/data/files/DF/86/EE/B6/EB6F8910C03A3F89B82BA2A8/Caderno-de-questoes-CPA.pdf",
+      "author": "Curadoria",
+      "pin_hash": "scrypt:32768:8:1$TyIgPygDT4hNIsyw$176d2b68ef2f7f6bc8eedeee549d20ffd7be77e8bd2dc05e97f3e13824de49d4eef6b548db3e2f4b28917414947277cb0db96ccc3b0a6fe5ca72473a21f58970",
+      "created_at": "2026-07-21T15:13:34.148757+00:00"
+    },
+    {
+      "id": "6107ecc7",
+      "question": "Simulado gratuito — Módulo 1 — Estrutura e Dinâmica do SFN (TopInvest, Nova CPA 2026)",
+      "answer": "848 questões grátis no total, divididas pelos 4 módulos da nova CPA. Não precisa login pra responder — só as explicações em vídeo são pagas.",
+      "url": "https://simulados.topinvest.com.br/simulados/nova-cpa-2026/iniciar/716",
+      "author": "Curadoria",
+      "pin_hash": "scrypt:32768:8:1$xJYc3Nxmr4V9TZIL$10c90e782f7da462547c5507d57e929546be428e5433a529f1608c37af0aa66ebd3cc55055e7ff1db42042fd89b9cf58dfdb3e3d802a6b4ece9ccf2859d70b4f",
+      "created_at": "2026-07-21T15:13:34.263477+00:00"
+    },
+    {
+      "id": "7cc1d31c",
+      "question": "Banco de questões navegável, por módulo (TopInvest)",
+      "answer": "Página com todas as questões da Nova CPA 2026 pra navegar uma a uma e ver a resposta certa, sem login. Dá pra filtrar por módulo na própria página.",
+      "url": "https://simulados.topinvest.com.br/simulados/nova-cpa-2026/questoes-de-prova",
+      "author": "Curadoria",
+      "pin_hash": "scrypt:32768:8:1$HAQZgjrrrmORfhb2$40d7034cc6821fbcc39e5b0e63f467da16be5543fc49654b14940609c2474b582115a9036e4ceb014ffcc22034f3cc810a1aed53454344961edf6ba11b6d4330",
+      "created_at": "2026-07-21T15:13:35.081047+00:00"
+    }
+  ],
+  "m2": [
+    {
+      "id": "2297c034",
+      "question": "Caderno de Questões oficial da CPA (Anbima) — Módulo 2 — Produtos do Mercado Financeiro",
+      "answer": "Documento oficial com 49 questões contextualizadas de múltipla escolha, com gabarito comentado, organizadas pelos códigos do Programa Detalhado (ex.: 1.1.2, 2.1.1.4.1). Direto da fonte regulatória, sem cadastro.",
+      "url": "https://www.anbima.com.br/data/files/DF/86/EE/B6/EB6F8910C03A3F89B82BA2A8/Caderno-de-questoes-CPA.pdf",
+      "author": "Curadoria",
+      "pin_hash": "scrypt:32768:8:1$3m3rkw3kxLkdlkVt$27874de140db179e3437fe4e016acdf4051413d82e154f621eda6eabf3fd5f20f8ae1f53620f483d869037bab53d16da2d67ef51f7128c898b77a0fec2a1c7bb",
+      "created_at": "2026-07-21T15:13:34.377218+00:00"
+    },
+    {
+      "id": "0163e8a8",
+      "question": "Simulado gratuito — Módulo 2 — Produtos do Mercado Financeiro (TopInvest, Nova CPA 2026)",
+      "answer": "848 questões grátis no total, divididas pelos 4 módulos da nova CPA. Não precisa login pra responder — só as explicações em vídeo são pagas.",
+      "url": "https://simulados.topinvest.com.br/simulados/nova-cpa-2026/iniciar/717",
+      "author": "Curadoria",
+      "pin_hash": "scrypt:32768:8:1$5a6TWHxnmowoPMjE$1a70556faf7773185c53085e3ea2172a21e4334d67a2c5f6ff8b30073fca37583d4ba1a9dfa1642120bd9727af844f48b409cf25983941a5fb62fd65753035bd",
+      "created_at": "2026-07-21T15:13:34.491454+00:00"
+    }
+  ],
+  "m3": [
+    {
+      "id": "77f562dc",
+      "question": "Caderno de Questões oficial da CPA (Anbima) — Módulo 3 — Relacionamento com o Cliente",
+      "answer": "Documento oficial com 49 questões contextualizadas de múltipla escolha, com gabarito comentado, organizadas pelos códigos do Programa Detalhado (ex.: 1.1.2, 2.1.1.4.1). Direto da fonte regulatória, sem cadastro.",
+      "url": "https://www.anbima.com.br/data/files/DF/86/EE/B6/EB6F8910C03A3F89B82BA2A8/Caderno-de-questoes-CPA.pdf",
+      "author": "Curadoria",
+      "pin_hash": "scrypt:32768:8:1$L0zvKSoHs3DZ4UK3$c4c09948b9af4c4ff7105f22eda97dc967a4f0e9f4393a27cb21033ca8e5452239e321c94ec09b01b17007856a3ade59bfdc7a6f54f63654d0e2c7fdf60e56ed",
+      "created_at": "2026-07-21T15:13:34.609549+00:00"
+    },
+    {
+      "id": "7fbe63b0",
+      "question": "Simulado gratuito — Módulo 3 — Relacionamento com o Cliente (TopInvest, Nova CPA 2026)",
+      "answer": "848 questões grátis no total, divididas pelos 4 módulos da nova CPA. Não precisa login pra responder — só as explicações em vídeo são pagas.",
+      "url": "https://simulados.topinvest.com.br/simulados/nova-cpa-2026/iniciar/718",
+      "author": "Curadoria",
+      "pin_hash": "scrypt:32768:8:1$EwitpVTpeDpjDRio$72abde2b350f2dac379821b86863b5bbbde6fdc7349498208205f1e91b4450942af93781b4ef87b9d0e075df86db0ec4c532c1f71995f3e758f845881f0c14bb",
+      "created_at": "2026-07-21T15:13:34.729057+00:00"
+    }
+  ],
+  "m4": [
+    {
+      "id": "51daa649",
+      "question": "Caderno de Questões oficial da CPA (Anbima) — Módulo 4 — Inovação e Desenvolvimento de Mercado",
+      "answer": "Documento oficial com 49 questões contextualizadas de múltipla escolha, com gabarito comentado, organizadas pelos códigos do Programa Detalhado (ex.: 1.1.2, 2.1.1.4.1). Direto da fonte regulatória, sem cadastro.",
+      "url": "https://www.anbima.com.br/data/files/DF/86/EE/B6/EB6F8910C03A3F89B82BA2A8/Caderno-de-questoes-CPA.pdf",
+      "author": "Curadoria",
+      "pin_hash": "scrypt:32768:8:1$QEZd0lDSUXKWJCop$61e0d669551a1adff49317d258c3251e39c392c2f5d4e65bab873982258f0c72e7b12d11336e357f6cdcb0ca361fea0268a43c7d5303e4bb200e94d7ae2a451c",
+      "created_at": "2026-07-21T15:13:34.847282+00:00"
+    },
+    {
+      "id": "1a25eec7",
+      "question": "Simulado gratuito — Módulo 4 — Inovação e Desenvolvimento de Mercado (TopInvest, Nova CPA 2026)",
+      "answer": "848 questões grátis no total, divididas pelos 4 módulos da nova CPA. Não precisa login pra responder — só as explicações em vídeo são pagas.",
+      "url": "https://simulados.topinvest.com.br/simulados/nova-cpa-2026/iniciar/719",
+      "author": "Curadoria",
+      "pin_hash": "scrypt:32768:8:1$FqmvzVD01pTCqeuM$09c92164e9dff838a5a006c1758ff2fb6f1df15b5233b85b47e16042012431fb228c5f672aea440410b1a48d3e5758c9d1f6f7df31badf471b1e9a6c09df677e",
+      "created_at": "2026-07-21T15:13:34.963797+00:00"
+    }
+  ]
+}

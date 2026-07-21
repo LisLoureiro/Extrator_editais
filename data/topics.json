@@ -1,0 +1,1245 @@
+[
+  {
+    "id": "m1",
+    "label": "1. Estrutura e Dinâmica do Sistema Financeiro Nacional",
+    "color": "#16a34a",
+    "weight": "20%",
+    "groups": [
+      {
+        "num": "1.1",
+        "label": "Sistema Financeiro Nacional — Órgãos e Participantes",
+        "items": [
+          {
+            "id": "1.1.1",
+            "text": "Órgãos normativos: CMN, CNSP, CNPC — características, funções e objetivos"
+          },
+          {
+            "id": "1.1.2",
+            "text": "Supervisão: Banco Central (BC), CVM, SUSEP, PREVIC — características, funções e objetivos"
+          },
+          {
+            "id": "1.1.3a",
+            "text": "Operadores: bancos, caixas econômicas, cooperativas de crédito, banco cooperativo",
+            "indent": 1
+          },
+          {
+            "id": "1.1.3b",
+            "text": "Operadores: instituições de pagamento, administradoras de consórcios, corretoras, distribuidoras, fintechs",
+            "indent": 1
+          },
+          {
+            "id": "1.1.3c",
+            "text": "Operadores: SCF, companhias hipotecárias, agências de fomento, sociedade de microcrédito, SCI",
+            "indent": 1
+          },
+          {
+            "id": "1.1.3d",
+            "text": "Operadores: B3, seguradoras, resseguradoras, EAPC, EFPC (fundos de pensão), sociedades de capitalização, corretoras de seguros",
+            "indent": 1
+          },
+          {
+            "id": "1.1.4",
+            "text": "Autorreguladores: Anbima, Apimec, Planejar, Ancord, FGC e FGCCoop"
+          },
+          {
+            "id": "1.1.5",
+            "text": "Sistema Brasileiro de Pagamentos (SBP)"
+          }
+        ]
+      },
+      {
+        "num": "1.2.1–1.2.2",
+        "label": "Política Econômica — Fluxo de Renda e Mercados",
+        "items": [
+          {
+            "id": "1.2.1",
+            "text": "Fluxo circular da renda: famílias, empresas, mercado e governo — impactos na economia"
+          },
+          {
+            "id": "1.2.2",
+            "text": "Subdivisões do mercado financeiro: monetário, cambial, de crédito e de capitais"
+          }
+        ]
+      },
+      {
+        "num": "1.2.3",
+        "label": "Política Fiscal",
+        "items": [
+          {
+            "id": "1.2.3a",
+            "text": "Conceito, objetivos, modelos e funções da política fiscal"
+          },
+          {
+            "id": "1.2.3b",
+            "text": "Relações: política fiscal × dívida pública × inflação × taxa de juros × investimentos"
+          },
+          {
+            "id": "1.2.3c",
+            "text": "Financiamento do Governo: Lei de Responsabilidade Fiscal e equilíbrio das contas públicas"
+          }
+        ]
+      },
+      {
+        "num": "1.2.4",
+        "label": "Política Monetária",
+        "items": [
+          {
+            "id": "1.2.4a",
+            "text": "Política monetária expansionista e contracionista"
+          },
+          {
+            "id": "1.2.4b",
+            "text": "Instrumentos: open market, redesconto e depósito compulsório"
+          },
+          {
+            "id": "1.2.4c",
+            "text": "Principais canais de transmissão da política monetária"
+          },
+          {
+            "id": "1.2.4d",
+            "text": "Influência dos instrumentos nas taxas de juros, preços dos ativos, inflação e atividade econômica"
+          },
+          {
+            "id": "1.2.4e",
+            "text": "Copom: atribuições, relação com a política monetária e impacto das decisões"
+          },
+          {
+            "id": "1.2.4f",
+            "text": "Regime de metas para a inflação e expectativas inflacionárias"
+          },
+          {
+            "id": "1.2.4g",
+            "text": "Relação entre meta Selic, taxa Selic, taxa do CDI e suas definições"
+          }
+        ]
+      },
+      {
+        "num": "1.2.5",
+        "label": "Política Cambial",
+        "items": [
+          {
+            "id": "1.2.5a",
+            "text": "Definição e objetivos da política cambial"
+          },
+          {
+            "id": "1.2.5b",
+            "text": "Regimes de taxas de câmbio, cupom cambial e reservas internacionais"
+          },
+          {
+            "id": "1.2.5c",
+            "text": "Relação entre cupom cambial e investimentos; swap cambial"
+          },
+          {
+            "id": "1.2.5d",
+            "text": "Taxa de câmbio nominal e real, PTAX, câmbio turismo e câmbio comercial"
+          }
+        ]
+      },
+      {
+        "num": "1.2.6–1.2.7",
+        "label": "Indicadores Econômicos e Riscos",
+        "items": [
+          {
+            "id": "1.2.6a",
+            "text": "PIB: definição e principais componentes"
+          },
+          {
+            "id": "1.2.6b",
+            "text": "IPCA, IGP-M, IPA e IPC-Fipe: definições, aplicações e relações entre eles"
+          },
+          {
+            "id": "1.2.6c",
+            "text": "Taxa de desemprego e impacto na economia"
+          },
+          {
+            "id": "1.2.6d",
+            "text": "Taxa básica de juros (Selic), Taxa DI e Taxa Referencial (TR)"
+          },
+          {
+            "id": "1.2.7",
+            "text": "Risco de liquidez, risco de crédito e risco de mercado"
+          }
+        ]
+      },
+      {
+        "num": "1.3.1–1.3.4",
+        "label": "Matemática Financeira — Juros e Taxas",
+        "items": [
+          {
+            "id": "1.3.1",
+            "text": "Taxa de juros nominal vs real; conceito de indexador"
+          },
+          {
+            "id": "1.3.2",
+            "text": "Capitalização simples vs composta: conceito, desconto, equivalência e proporcionalidade"
+          },
+          {
+            "id": "1.3.3a",
+            "text": "Fluxo de caixa: cupom, amortizações, Valor Presente (VP), Valor Futuro (VF) e VPL",
+            "indent": 1
+          },
+          {
+            "id": "1.3.3b",
+            "text": "Taxa de desconto; taxa bruta vs taxa líquida de impostos",
+            "indent": 1
+          },
+          {
+            "id": "1.3.3c",
+            "text": "TIR, custo de oportunidade, taxa livre de risco e CMPC",
+            "indent": 1
+          },
+          {
+            "id": "1.3.3d",
+            "text": "Duration vs prazo; alavancagem financeira e custos de captação",
+            "indent": 1
+          },
+          {
+            "id": "1.3.3e",
+            "text": "Retorno histórico e retorno esperado: de um ativo e de uma carteira",
+            "indent": 1
+          },
+          {
+            "id": "1.3.4",
+            "text": "Taxas: nominal, efetiva e real (fórmula de Fisher); prefixada e pós-fixada; juros simples e compostos"
+          }
+        ]
+      },
+      {
+        "num": "1.3.5–1.3.8",
+        "label": "Operações de Crédito e Amortização",
+        "items": [
+          {
+            "id": "1.3.5",
+            "text": "Taxa de desconto comercial"
+          },
+          {
+            "id": "1.3.6",
+            "text": "Prazo de retorno (payback)"
+          },
+          {
+            "id": "1.3.7",
+            "text": "Sistemas de amortização: SAC e Price"
+          },
+          {
+            "id": "1.3.8",
+            "text": "Desconto bancário simples e antecipação de recebíveis"
+          }
+        ]
+      },
+      {
+        "num": "1.4.1–1.4.3",
+        "label": "Regulação e Infraestrutura — IMFs e Basileia",
+        "items": [
+          {
+            "id": "1.4.1a",
+            "text": "IMFs: Sistemas de pagamentos — SPB e SPI (pagamentos instantâneos)"
+          },
+          {
+            "id": "1.4.1b",
+            "text": "Sistema Especial de Liquidação e Custódia (Selic)"
+          },
+          {
+            "id": "1.4.1c",
+            "text": "Contrapartes centrais, depositários centrais e entidade registradora"
+          },
+          {
+            "id": "1.4.2",
+            "text": "Bacen: Comef, Depósito Compulsório, Linhas de Liquidez (LLI e LLT)"
+          },
+          {
+            "id": "1.4.3",
+            "text": "Risco sistêmico; Índice de Basileia I, II e III — riscos de liquidez e alavancagem"
+          }
+        ]
+      },
+      {
+        "num": "1.4.4–1.4.12",
+        "label": "Infraestrutura, Classificação e Autorregulação",
+        "items": [
+          {
+            "id": "1.4.4",
+            "text": "Clearing houses e funções no mercado financeiro"
+          },
+          {
+            "id": "1.4.5",
+            "text": "Impactos do risco de contraparte"
+          },
+          {
+            "id": "1.4.6",
+            "text": "B3 e Selic: responsabilidades"
+          },
+          {
+            "id": "1.4.7",
+            "text": "Portabilidade de custódia entre instituições"
+          },
+          {
+            "id": "1.4.8",
+            "text": "Desintermediação financeira"
+          },
+          {
+            "id": "1.4.9",
+            "text": "BSM — supervisão de mercados"
+          },
+          {
+            "id": "1.4.10",
+            "text": "Classificação de investidores: qualificados, profissionais e não-residentes (CVM 30)"
+          },
+          {
+            "id": "1.4.11",
+            "text": "Lei de Liberdade Econômica — Lei 13.874/19"
+          },
+          {
+            "id": "1.4.12a",
+            "text": "Código de distribuição Anbima: objetivo, abrangência e princípios gerais de conduta",
+            "indent": 1
+          },
+          {
+            "id": "1.4.12b",
+            "text": "Código de distribuição: conheça sua clientela (KYC) e suitability",
+            "indent": 1
+          },
+          {
+            "id": "1.4.12c",
+            "text": "Código de distribuição: publicidade, transparência na remuneração e transferência de produtos",
+            "indent": 1
+          },
+          {
+            "id": "1.4.12d",
+            "text": "Código de distribuição: serviços no exterior, apuração de valores de referência e distribuição private",
+            "indent": 1
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "m2",
+    "label": "2. Produtos do Mercado Financeiro",
+    "color": "#2563eb",
+    "weight": "40%",
+    "groups": [
+      {
+        "num": "2.1.1.1 (a)",
+        "label": "Renda Fixa — Títulos Públicos Federais",
+        "items": [
+          {
+            "id": "2.1.1.1.1a",
+            "text": "NTN-B e NTN-B Principal — características e uso"
+          },
+          {
+            "id": "2.1.1.1.1b",
+            "text": "LFT (Letra Financeira do Tesouro)"
+          },
+          {
+            "id": "2.1.1.1.1c",
+            "text": "LTN (Letra do Tesouro Nacional)"
+          },
+          {
+            "id": "2.1.1.1.1d",
+            "text": "Plataforma do Tesouro Direto"
+          },
+          {
+            "id": "2.1.1.1.2",
+            "text": "Tesouro Prefixado, Tesouro Selic, Tesouro IPCA+, Tesouro Educa+, Tesouro Renda+"
+          }
+        ]
+      },
+      {
+        "num": "2.1.1.1 (b)",
+        "label": "Renda Fixa — Títulos Bancários e Privados",
+        "items": [
+          {
+            "id": "2.1.1.1.3a",
+            "text": "CDB — Certificado de Depósito Bancário"
+          },
+          {
+            "id": "2.1.1.1.3b",
+            "text": "RDB — Recibo de Depósito Bancário; RDC — Recibo de Depósito Cooperativo"
+          },
+          {
+            "id": "2.1.1.1.3c",
+            "text": "LCI — Letra de Crédito Imobiliário"
+          },
+          {
+            "id": "2.1.1.1.3d",
+            "text": "LCA — Letra de Crédito do Agronegócio"
+          },
+          {
+            "id": "2.1.1.1.3e",
+            "text": "LCD — Letra de Crédito de Desenvolvimento"
+          },
+          {
+            "id": "2.1.1.1.4a",
+            "text": "Debêntures: conceito e características gerais"
+          },
+          {
+            "id": "2.1.1.1.4b",
+            "text": "Debênture de infraestrutura",
+            "indent": 1
+          },
+          {
+            "id": "2.1.1.1.4c",
+            "text": "Debêntures conversíveis e permutáveis",
+            "indent": 1
+          },
+          {
+            "id": "2.1.1.1.5",
+            "text": "CRI — Certificado de Recebíveis Imobiliários"
+          },
+          {
+            "id": "2.1.1.1.6",
+            "text": "CRA — Certificado de Recebíveis do Agronegócio"
+          },
+          {
+            "id": "2.1.1.1.7",
+            "text": "Rating de crédito: conceito e aplicação"
+          }
+        ]
+      },
+      {
+        "num": "2.1.1.1 (c)",
+        "label": "Renda Fixa — Poupança, TR, TLP e Tributação",
+        "items": [
+          {
+            "id": "2.1.1.1.8a",
+            "text": "Poupança: importância no SFH, garantias, data de aniversário"
+          },
+          {
+            "id": "2.1.1.1.8b",
+            "text": "Poupança: custos, tributação, rentabilidade e riscos",
+            "indent": 1
+          },
+          {
+            "id": "2.1.1.1.9",
+            "text": "TR — Taxa Referencial"
+          },
+          {
+            "id": "2.1.1.1.10",
+            "text": "TLP — Taxa de Longo Prazo"
+          },
+          {
+            "id": "2.1.1.1.11",
+            "text": "Tributação de aplicações de renda fixa (tabela regressiva de IR)"
+          },
+          {
+            "id": "2.1.1.1.12",
+            "text": "IOF — Imposto sobre Operações Financeiras em renda fixa"
+          }
+        ]
+      },
+      {
+        "num": "2.1.1.2",
+        "label": "Renda Variável — Ações",
+        "items": [
+          {
+            "id": "2.1.1.2.1",
+            "text": "Renda variável: definição e características"
+          },
+          {
+            "id": "2.1.1.2.2a",
+            "text": "Empresa limitada vs S/A; S/A aberta vs fechada; empresa listada vs não listada"
+          },
+          {
+            "id": "2.1.1.2.2b",
+            "text": "Classes de ações: ordinárias, preferenciais, units, BDRs e bônus de subscrição"
+          },
+          {
+            "id": "2.1.1.2.2c",
+            "text": "Capital próprio vs de terceiros; IPO, OPA e follow on"
+          },
+          {
+            "id": "2.1.1.2.2d",
+            "text": "Mercado primário vs secundário"
+          },
+          {
+            "id": "2.1.1.2.2e",
+            "text": "Eventos corporativos: AGE e AGO"
+          },
+          {
+            "id": "2.1.1.2.2f",
+            "text": "Dividendos, JCP e restituição de capital",
+            "indent": 1
+          },
+          {
+            "id": "2.1.1.2.2g",
+            "text": "Grupamentos, desdobramentos, bonificação e subscrição",
+            "indent": 1
+          },
+          {
+            "id": "2.1.1.2.2h",
+            "text": "Índices: Ibovespa, IBrX100 e IBrX50"
+          },
+          {
+            "id": "2.1.1.2.3a",
+            "text": "Governança corporativa: segmentos de listagem, conselho de administração"
+          },
+          {
+            "id": "2.1.1.2.3b",
+            "text": "Tag along, drag along e free float",
+            "indent": 1
+          }
+        ]
+      },
+      {
+        "num": "2.1.1.3–2.1.1.4",
+        "label": "Tributação de Renda Variável e COE",
+        "items": [
+          {
+            "id": "2.1.1.3a",
+            "text": "Tributação de renda variável: alíquotas e isenções"
+          },
+          {
+            "id": "2.1.1.3b",
+            "text": "Compensação de perdas; IOF em renda variável",
+            "indent": 1
+          },
+          {
+            "id": "2.1.1.4a",
+            "text": "COE — Certificado de Operações Estruturadas: regras e estrutura via derivativos"
+          },
+          {
+            "id": "2.1.1.4b",
+            "text": "COE: capital protegido vs capital em risco; tributação",
+            "indent": 1
+          }
+        ]
+      },
+      {
+        "num": "2.1.2.2",
+        "label": "Fundos de Investimento — CVM 175 (Parte Geral)",
+        "items": [
+          {
+            "id": "2.1.2.2a",
+            "text": "Definição, condomínio, constituição e registro na CVM"
+          },
+          {
+            "id": "2.1.2.2b",
+            "text": "Estrutura: divisão em classes e subclasses; segregação patrimonial"
+          },
+          {
+            "id": "2.1.2.2c",
+            "text": "Cotas: emissão, subscrição, integralização, resgate e amortização"
+          },
+          {
+            "id": "2.1.2.2d",
+            "text": "Classes abertas e fechadas; distribuição; investimento por conta e ordem"
+          },
+          {
+            "id": "2.1.2.2e",
+            "text": "Divulgação de informações, cota e rentabilidade"
+          },
+          {
+            "id": "2.1.2.2f",
+            "text": "Assembleia de cotistas: geral e especial"
+          },
+          {
+            "id": "2.1.2.2g",
+            "text": "Prestação de serviços: administração, gestão, custódia e negociação"
+          },
+          {
+            "id": "2.1.2.2h",
+            "text": "Remuneração: taxa de administração, ingresso, saída, máxima de distribuição e acordos"
+          },
+          {
+            "id": "2.1.2.2i",
+            "text": "Vedações, obrigações e normas de conduta"
+          },
+          {
+            "id": "2.1.2.2j",
+            "text": "Patrimônio líquido negativo: responsabilidade limitada, ilimitada e insolvência",
+            "indent": 1
+          }
+        ]
+      },
+      {
+        "num": "2.1.2.3",
+        "label": "Fundos de Investimento Financeiro (FIF) — CVM 175 Anexo I",
+        "items": [
+          {
+            "id": "2.1.2.3a",
+            "text": "Obrigações do administrador, gestor e custodiante; vedações"
+          },
+          {
+            "id": "2.1.2.3b",
+            "text": "Carteira: ativos no Brasil e no exterior; limites por emissor e por modalidade"
+          },
+          {
+            "id": "2.1.2.3c",
+            "text": "Tipificação: fundos de renda fixa e de ações"
+          },
+          {
+            "id": "2.1.2.3d",
+            "text": "Tipificação: fundos cambiais e multimercados",
+            "indent": 1
+          },
+          {
+            "id": "2.1.2.3e",
+            "text": "Tipificação: FI-Infra, fundos para garantia de locação e concentração em crédito privado",
+            "indent": 1
+          },
+          {
+            "id": "2.1.2.3f",
+            "text": "Investimento em cotas de outros FIFs; exposição ao risco de capital; classes restritas"
+          }
+        ]
+      },
+      {
+        "num": "2.1.3–2.1.4",
+        "label": "Tributação em Fundos e FIIs",
+        "items": [
+          {
+            "id": "2.1.3a",
+            "text": "Tributação em fundos: IOF e Imposto de Renda (come-cotas e resgate)"
+          },
+          {
+            "id": "2.1.4a",
+            "text": "FIIs — Fundos de Investimento Imobiliário: ambiente de negociação e cotas"
+          },
+          {
+            "id": "2.1.4b",
+            "text": "FIIs: risco de liquidez, crédito, vacância e composição de ativos",
+            "indent": 1
+          },
+          {
+            "id": "2.1.4c",
+            "text": "FIIs: dinâmica de dividendos e regras de distribuição",
+            "indent": 1
+          },
+          {
+            "id": "2.1.4d",
+            "text": "FIIs: fundos de tijolos, papel e híbridos — diferenças; tributação e custos",
+            "indent": 1
+          }
+        ]
+      },
+      {
+        "num": "2.2",
+        "label": "Previdência Complementar — PGBL e VGBL",
+        "items": [
+          {
+            "id": "2.2.1a",
+            "text": "PGBL: definição, público-alvo, principais características e utilizações"
+          },
+          {
+            "id": "2.2.1b",
+            "text": "VGBL: definição, público-alvo, principais características e utilizações"
+          },
+          {
+            "id": "2.2.2a",
+            "text": "Regime progressivo (tributável/compensável): base de cálculo, alíquotas, público-alvo"
+          },
+          {
+            "id": "2.2.2b",
+            "text": "Regime regressivo (definitivo/exclusivo): base de cálculo, alíquotas, público-alvo"
+          },
+          {
+            "id": "2.2.3a",
+            "text": "Fases do produto: contribuição e benefícios; taxa de administração"
+          },
+          {
+            "id": "2.2.3b",
+            "text": "Portabilidade externa e interna: regras e carências"
+          },
+          {
+            "id": "2.2.3c",
+            "text": "Tipos de renda: vitalícia, temporária, por prazo certo, reversão a beneficiário, pagamento único"
+          }
+        ]
+      },
+      {
+        "num": "2.3",
+        "label": "Produtos de Financiamento e Crédito",
+        "items": [
+          {
+            "id": "2.3.1",
+            "text": "Princípios de crédito: rating, score Serasa, SCR; diferenças entre empréstimo, financiamento e leasing"
+          },
+          {
+            "id": "2.3.2",
+            "text": "Cartão de crédito: limites, juros, pagamento parcial, refinanciamento de faturas"
+          },
+          {
+            "id": "2.3.3",
+            "text": "Cheque especial: vencimento, cálculo de juros e IOF"
+          },
+          {
+            "id": "2.3.4",
+            "text": "Crédito consignado: margem, desconto, vantagens de juros e prazo"
+          },
+          {
+            "id": "2.3.5",
+            "text": "CDC — Crédito Direto ao Consumidor: garantias, prazos e destinação"
+          },
+          {
+            "id": "2.3.6",
+            "text": "Crédito imobiliário"
+          },
+          {
+            "id": "2.3.7",
+            "text": "Capital de giro"
+          },
+          {
+            "id": "2.3.8",
+            "text": "Consórcio"
+          }
+        ]
+      },
+      {
+        "num": "2.4",
+        "label": "Serviços Bancários",
+        "items": [
+          {
+            "id": "2.4.1a",
+            "text": "Conta corrente: recebimento de salários, depósitos à vista, garantias, depósito compulsório"
+          },
+          {
+            "id": "2.4.1b",
+            "text": "Boleto bancário e serviços digitais"
+          },
+          {
+            "id": "2.4.1c",
+            "text": "PIX: definição, funcionamento, chaves, tarifas, liquidação e aplicações (PF e PJ)"
+          },
+          {
+            "id": "2.4.1d",
+            "text": "Tarifas: critérios de cobrança e direito à gratuidade; atendimento bancário (horários, filas)"
+          },
+          {
+            "id": "2.4.2",
+            "text": "Conta internacional: facilidades, IOF e implicações de IR no Brasil"
+          },
+          {
+            "id": "2.4.3",
+            "text": "Compra e venda de moeda estrangeira: regras para correspondente bancário e recompra"
+          }
+        ]
+      },
+      {
+        "num": "2.5",
+        "label": "Seguros de Vida e Patrimoniais",
+        "items": [
+          {
+            "id": "2.5.1a",
+            "text": "Seguro de vida inteira"
+          },
+          {
+            "id": "2.5.1b",
+            "text": "Seguro de vida temporário"
+          },
+          {
+            "id": "2.5.1c",
+            "text": "Seguro de vida tradicional"
+          },
+          {
+            "id": "2.5.2a",
+            "text": "Seguro patrimonial: automóveis"
+          },
+          {
+            "id": "2.5.2b",
+            "text": "Seguro patrimonial: residencial"
+          },
+          {
+            "id": "2.5.2c",
+            "text": "Seguro prestamista"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "m3",
+    "label": "3. Relacionamento com o Cliente",
+    "color": "#9333ea",
+    "weight": "30%",
+    "groups": [
+      {
+        "num": "3.1.1–3.1.2",
+        "label": "Finanças Pessoais — Perfil e Ciclo de Vida",
+        "items": [
+          {
+            "id": "3.1.1",
+            "text": "Faixa etária × exposição ao risco × produtos orientados ao perfil do investidor"
+          },
+          {
+            "id": "3.1.2a",
+            "text": "Ciclo de vida: acumulação de capital"
+          },
+          {
+            "id": "3.1.2b",
+            "text": "Ciclo de vida: crescimento patrimonial",
+            "indent": 1
+          },
+          {
+            "id": "3.1.2c",
+            "text": "Ciclo de vida: preservação de capital",
+            "indent": 1
+          },
+          {
+            "id": "3.1.2d",
+            "text": "Ciclo de vida: distribuição de renda",
+            "indent": 1
+          }
+        ]
+      },
+      {
+        "num": "3.1.3",
+        "label": "Orçamento e Gestão de Dívidas",
+        "items": [
+          {
+            "id": "3.1.3a",
+            "text": "Educação financeira básica: receitas e despesas pessoais/familiares, capacidade de poupança"
+          },
+          {
+            "id": "3.1.3b",
+            "text": "Gestão de dívidas: avaliação da melhor dívida, empréstimo e financiamento"
+          },
+          {
+            "id": "3.1.3c",
+            "text": "Modalidades de crédito: CDC, crédito pessoal, consignado, cartão, cheque especial",
+            "indent": 1
+          },
+          {
+            "id": "3.1.3d",
+            "text": "Crédito com garantia, rotativo, imobiliário, veículos, estudantil",
+            "indent": 1
+          },
+          {
+            "id": "3.1.3e",
+            "text": "Microcrédito, crédito rural, reforma/construção e energia sustentável",
+            "indent": 1
+          },
+          {
+            "id": "3.1.3f",
+            "text": "Reserva de emergência: montante necessário e ativos de alta liquidez"
+          }
+        ]
+      },
+      {
+        "num": "3.1.4–3.1.6",
+        "label": "Balanço Patrimonial e Planejamento Pessoal",
+        "items": [
+          {
+            "id": "3.1.4",
+            "text": "Balanço patrimonial: liquidez, cobertura de despesas, endividamento, ativos de uso/não uso, patrimônio líquido"
+          },
+          {
+            "id": "3.1.5a",
+            "text": "Planejamento financeiro pessoal: etapas (diagnóstico, plano de ação, implementação, monitoramento)"
+          },
+          {
+            "id": "3.1.5b",
+            "text": "Metas financeiras, planejamento de investimentos e fundo educacional",
+            "indent": 1
+          },
+          {
+            "id": "3.1.5c",
+            "text": "Planejamento para aposentadoria e cálculo de independência financeira",
+            "indent": 1
+          },
+          {
+            "id": "3.1.6a",
+            "text": "Tributação PF: declaração de IR — o que deve ser declarado"
+          },
+          {
+            "id": "3.1.6b",
+            "text": "Classificação de rendimentos; modelo completo vs desconto simplificado",
+            "indent": 1
+          }
+        ]
+      },
+      {
+        "num": "3.2–3.3",
+        "label": "Orientações Financeiras e Classificação de Investidores",
+        "items": [
+          {
+            "id": "3.2.1",
+            "text": "Tipos de investimento × tolerância a risco × horizonte de investimento"
+          },
+          {
+            "id": "3.2.2",
+            "text": "Gestão financeira: financiamento de emergências, utilização de crédito e gestão de dívidas"
+          },
+          {
+            "id": "3.2.3",
+            "text": "Gestão de investimentos"
+          },
+          {
+            "id": "3.2.4",
+            "text": "Gestão de risco e seguros"
+          },
+          {
+            "id": "3.3.1",
+            "text": "Perfis da pessoa investidora: conservador, moderado, arrojado"
+          },
+          {
+            "id": "3.3.2",
+            "text": "Adequação de produtos financeiros ao perfil"
+          },
+          {
+            "id": "3.3.3",
+            "text": "Avaliação de risco e retorno"
+          },
+          {
+            "id": "3.3.4",
+            "text": "Diversificação de carteira"
+          },
+          {
+            "id": "3.3.5",
+            "text": "Pessoa investidora profissional e qualificada"
+          }
+        ]
+      },
+      {
+        "num": "3.4.1",
+        "label": "Código de Conduta Ética Anbima",
+        "items": [
+          {
+            "id": "3.4.1a",
+            "text": "Os nove princípios éticos"
+          },
+          {
+            "id": "3.4.1b",
+            "text": "Regras gerais de conduta para pessoas candidatas"
+          },
+          {
+            "id": "3.4.1c",
+            "text": "Regras gerais de conduta para profissionais com certificação"
+          },
+          {
+            "id": "3.4.1d",
+            "text": "Deveres profissionais"
+          }
+        ]
+      },
+      {
+        "num": "3.4.2",
+        "label": "Suitability e Código de Distribuição Anbima",
+        "items": [
+          {
+            "id": "3.4.2a",
+            "text": "Objetivos do código Anbima"
+          },
+          {
+            "id": "3.4.2b",
+            "text": "Documentação e registro de informações da clientela"
+          },
+          {
+            "id": "3.4.2c",
+            "text": "Ferramentas e metodologias de avaliação de suitability"
+          },
+          {
+            "id": "3.4.2d",
+            "text": "Adequação dos produtos ao perfil e ao objetivo da clientela"
+          },
+          {
+            "id": "3.4.2e",
+            "text": "Monitoramento contínuo da suitability; comunicação clara e transparente"
+          },
+          {
+            "id": "3.4.2f",
+            "text": "Gestão de conflitos de interesses"
+          }
+        ]
+      },
+      {
+        "num": "3.4.3–3.4.4",
+        "label": "Ética Profissional e Riscos da Atividade",
+        "items": [
+          {
+            "id": "3.4.3a",
+            "text": "Técnicas de atendimento: escuta ativa, personalização, solução proativa, gerenciamento de expectativas"
+          },
+          {
+            "id": "3.4.3b",
+            "text": "Ética e responsabilidade no atendimento"
+          },
+          {
+            "id": "3.4.3c",
+            "text": "Conflitos de interesse: relações pessoais, benefícios e incentivos"
+          },
+          {
+            "id": "3.4.3d",
+            "text": "Medidas de gestão: políticas claras, treinamento, divulgação, segregação, comitês, proibições, transparência",
+            "indent": 1
+          },
+          {
+            "id": "3.4.4",
+            "text": "Riscos da atividade profissional: operacional, regulatório, legal e de imagem"
+          }
+        ]
+      },
+      {
+        "num": "3.4.5",
+        "label": "PLDFT — Prevenção à Lavagem de Dinheiro",
+        "items": [
+          {
+            "id": "3.4.5a",
+            "text": "Legislação e regulamentação aplicável: crime e infração administrativa"
+          },
+          {
+            "id": "3.4.5b",
+            "text": "Responsabilidades administrativa e legal (entidades e pessoas físicas sujeitas)"
+          },
+          {
+            "id": "3.4.5c",
+            "text": "Modelo baseado em risco: avaliação interna, política, controle de efetividade"
+          },
+          {
+            "id": "3.4.5d",
+            "text": "Princípio KYC: função do cadastro, implicações do cadastro desatualizado, proteção da instituição"
+          }
+        ]
+      },
+      {
+        "num": "3.4.6",
+        "label": "LGPD e Sigilo Bancário",
+        "items": [
+          {
+            "id": "3.4.6a",
+            "text": "LGPD (Lei 13.709/18): conceito, aplicabilidade e confidencialidade digital"
+          },
+          {
+            "id": "3.4.6b",
+            "text": "Sigilo bancário (LC 105/2001)"
+          },
+          {
+            "id": "3.4.6c",
+            "text": "Registro de operações, operações suspeitas e caracterização"
+          },
+          {
+            "id": "3.4.6d",
+            "text": "Obrigatoriedade de comunicação; indisponibilidade de bens por resoluções ONU"
+          },
+          {
+            "id": "3.4.6e",
+            "text": "Princípio 'Conheça sua parceria'"
+          }
+        ]
+      },
+      {
+        "num": "3.4.7",
+        "label": "Crimes e Ilícitos contra o Mercado de Capitais",
+        "items": [
+          {
+            "id": "3.4.7.1a",
+            "text": "Manipulação do mercado (art. 27-C da Lei 6.385/76)"
+          },
+          {
+            "id": "3.4.7.1b",
+            "text": "Uso indevido de informação privilegiada (art. 27-D): insider primário, secundário e repasse"
+          },
+          {
+            "id": "3.4.7.1c",
+            "text": "Exercício irregular de cargo/profissão (art. 27-E); omissão imprópria (CP art. 13 §2º)"
+          },
+          {
+            "id": "3.4.7.2a",
+            "text": "Ilícitos CVM 62: tipologia aberta e suas implicações profissionais"
+          },
+          {
+            "id": "3.4.7.2b",
+            "text": "Criação de condições artificiais e money pass",
+            "indent": 1
+          },
+          {
+            "id": "3.4.7.2c",
+            "text": "Manipulação de preços: spoofing, layering, manipulação de benchmark",
+            "indent": 1
+          },
+          {
+            "id": "3.4.7.2d",
+            "text": "Operações fraudulentas e churning",
+            "indent": 1
+          },
+          {
+            "id": "3.4.7.2e",
+            "text": "Práticas não equitativas: insider trading e front running",
+            "indent": 1
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "m4",
+    "label": "4. Inovação e Desenvolvimento de Mercado",
+    "color": "#ea580c",
+    "weight": "10%",
+    "groups": [
+      {
+        "num": "4.1–4.3",
+        "label": "ESG no Mercado Financeiro",
+        "items": [
+          {
+            "id": "4.1.1",
+            "text": "Conceitos de ESG: Environment (ambiental), Social e Governance (governança)"
+          },
+          {
+            "id": "4.1.2",
+            "text": "Aspectos ambientais"
+          },
+          {
+            "id": "4.1.3",
+            "text": "Aspectos sociais"
+          },
+          {
+            "id": "4.1.4",
+            "text": "Aspectos de governança corporativa"
+          },
+          {
+            "id": "4.2.1",
+            "text": "A relação entre ESG e finanças; impactos na indústria de investimentos"
+          },
+          {
+            "id": "4.2.2",
+            "text": "Conceitos de investimentos ESG: produtos e estratégias"
+          },
+          {
+            "id": "4.2.3",
+            "text": "Avaliação de investimentos ESG: desafios, Anbima (CVM 175 art.49), CVM e PRI"
+          },
+          {
+            "id": "4.3",
+            "text": "Identificação de fundos sustentáveis (IS) e fundos que integram questões ESG"
+          }
+        ]
+      },
+      {
+        "num": "4.4.1–4.4.3",
+        "label": "DeFi, Blockchain e Smart Contracts",
+        "items": [
+          {
+            "id": "4.4.1",
+            "text": "DeFi: finanças tradicionais vs descentralizadas; vantagens"
+          },
+          {
+            "id": "4.4.2",
+            "text": "Conceito de Blockchain"
+          },
+          {
+            "id": "4.4.3a",
+            "text": "Smart contracts: conceito, componentes, funcionamento e contratos autoexecutáveis"
+          },
+          {
+            "id": "4.4.3b",
+            "text": "Plataformas de smart contracts; aplicações práticas (empréstimos, DEXs)",
+            "indent": 1
+          },
+          {
+            "id": "4.4.3c",
+            "text": "Smart contracts em seguros (apólices automatizadas) e imobiliário",
+            "indent": 1
+          },
+          {
+            "id": "4.4.3d",
+            "text": "Governança descentralizada e DAOs",
+            "indent": 1
+          }
+        ]
+      },
+      {
+        "num": "4.4.4–4.4.5",
+        "label": "Tokenização e Novas Estruturas de Mercado",
+        "items": [
+          {
+            "id": "4.4.4a",
+            "text": "Tokenização: conceito básico e tipos de tokens"
+          },
+          {
+            "id": "4.4.4b",
+            "text": "Benefícios da tokenização; riscos e desafios (segurança, regulação, tecnologia)",
+            "indent": 1
+          },
+          {
+            "id": "4.4.4c",
+            "text": "Tokenização de ativos financeiros, imóveis e artes",
+            "indent": 1
+          },
+          {
+            "id": "4.4.5a",
+            "text": "NFT (Non-Fungible Token) e stablecoins"
+          },
+          {
+            "id": "4.4.5b",
+            "text": "Renda fixa digital; ETF bitcoin; ETF novas moedas digitais"
+          },
+          {
+            "id": "4.4.5c",
+            "text": "DREX — Moeda Digital do Banco Central (CBDC)"
+          }
+        ]
+      },
+      {
+        "num": "4.5",
+        "label": "Open Finance, Open Investment e Open Insurance",
+        "items": [
+          {
+            "id": "4.5.1a",
+            "text": "Open Finance: conceitos, aplicabilidade e CreditScore"
+          },
+          {
+            "id": "4.5.1b",
+            "text": "Open Finance: vantagens de adimplência; Resolução Conjunta BCB/CMN nº1/2020 e CVM 175",
+            "indent": 1
+          },
+          {
+            "id": "4.5.2",
+            "text": "Consequências do Open Finance no mercado financeiro brasileiro"
+          },
+          {
+            "id": "4.5.3",
+            "text": "Open Investment: vantagens, desvantagens; portabilidade de valores mobiliários (CVM 229, 209, 210)"
+          },
+          {
+            "id": "4.5.4",
+            "text": "Open Insurance: conceitos, vantagens e desvantagens"
+          }
+        ]
+      },
+      {
+        "num": "4.6",
+        "label": "Inteligência Artificial no Mercado Financeiro",
+        "items": [
+          {
+            "id": "4.6.1a",
+            "text": "IA Generativa: conceitos gerais, aplicabilidade e modelos preditivos"
+          },
+          {
+            "id": "4.6.2a",
+            "text": "IA Regenerativa: conceitos gerais, aplicabilidade e modelos preditivos"
+          },
+          {
+            "id": "4.6.3",
+            "text": "Atendimento e suporte com IA: chatbots e assistentes virtuais"
+          }
+        ]
+      },
+      {
+        "num": "4.7",
+        "label": "Fintechs e Meios de Pagamento",
+        "items": [
+          {
+            "id": "4.7.1",
+            "text": "O que são as fintechs de hoje"
+          },
+          {
+            "id": "4.7.2",
+            "text": "Sandbox regulatório (BCB e CVM)"
+          },
+          {
+            "id": "4.7.3",
+            "text": "Relação entre fintechs e Open Finance; desintermediação financeira"
+          },
+          {
+            "id": "4.7.4",
+            "text": "Regulação de fintechs"
+          },
+          {
+            "id": "4.7.5",
+            "text": "Meios de pagamento: conceitos, arranjo, adquirente e sub-adquirente"
+          }
+        ]
+      }
+    ]
+  }
+]

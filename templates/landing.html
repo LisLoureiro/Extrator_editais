@@ -1,0 +1,370 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Checklists de Estudo — transforme qualquer edital num checklist</title>
+<style>
+  @import url('https://fonts.googleapis.com/css2?family=Baloo+2:wght@500;600;700&family=Inter:wght@400;500;600;700&display=swap');
+
+  :root{
+    --bg: #EDF1F5;
+    --surface: #FFFFFF;
+    --surface-2: #F5F8FA;
+    --ink: #1D2939;
+    --ink-soft: #64717E;
+    --blue: #3E6FA0;
+    --blue-deep: #29506F;
+    --blue-soft: #DCE8F2;
+    --line: #DCE3EA;
+    --shadow: 0 14px 34px -14px rgba(29,41,57,0.18);
+  }
+
+  *{ box-sizing:border-box; }
+  html,body{ margin:0; padding:0; }
+  body{
+    background: var(--bg);
+    color: var(--ink);
+    font-family: 'Inter', sans-serif;
+    -webkit-font-smoothing: antialiased;
+  }
+  a{ text-decoration:none; color:inherit; }
+  h1,h2,h3,.brand{ font-family:'Baloo 2', sans-serif; }
+
+  header{
+    display:flex;
+    align-items:center;
+    justify-content:space-between;
+    max-width:1120px;
+    margin:0 auto;
+    padding: 28px 32px 0;
+  }
+  .brand{
+    display:flex; align-items:center; gap:10px;
+    font-weight:600; font-size:1.15rem;
+  }
+  .brand-mark{
+    width:36px; height:36px;
+    border-radius: 12px 12px 12px 4px;
+    background: var(--blue);
+    display:flex; align-items:center; justify-content:center;
+  }
+  .brand-mark svg{ width:18px; height:18px; }
+  .nav-actions{ display:flex; align-items:center; gap:10px; }
+  .btn{
+    font-family:'Inter', sans-serif;
+    font-weight:600; font-size:0.93rem;
+    padding:10px 22px;
+    border-radius:999px;
+    border:none;
+    cursor:pointer;
+    display:inline-flex; align-items:center; gap:6px;
+    transition: transform .16s ease, box-shadow .16s ease, background .16s ease, border-color .16s ease;
+  }
+  .btn-ghost{ background:transparent; color:var(--ink-soft); }
+  .btn-ghost:hover{ background: var(--surface-2); color:var(--ink); }
+  .btn-primary{ background: var(--blue-deep); color:white; box-shadow: 0 8px 18px -6px rgba(41,80,111,0.5); }
+  .btn-primary:hover{ transform: translateY(-2px); box-shadow: 0 12px 22px -6px rgba(41,80,111,0.55); }
+  .btn-secondary{ background: var(--surface); color: var(--ink); border:1.5px solid var(--line); }
+  .btn-secondary:hover{ transform: translateY(-2px); border-color: var(--blue); }
+
+  .hero{
+    max-width:1120px;
+    margin: 0 auto;
+    padding: 56px 32px 20px;
+    display:grid;
+    grid-template-columns: 1.05fr 0.95fr;
+    gap:56px;
+    align-items:center;
+  }
+  .eyebrow{
+    display:inline-flex; align-items:center; gap:8px;
+    font-family:'Inter',sans-serif;
+    font-weight:600; font-size:0.8rem;
+    color: var(--blue-deep);
+    background: var(--blue-soft);
+    padding:6px 14px;
+    border-radius:999px;
+    margin-bottom:20px;
+  }
+  .eyebrow-dot{ width:6px; height:6px; border-radius:50%; background:var(--blue); }
+  h1{
+    font-size:2.7rem;
+    line-height:1.16;
+    font-weight:600;
+    margin:0 0 20px;
+    color: var(--ink);
+  }
+  .subtext{
+    font-size:1.05rem;
+    line-height:1.65;
+    color: var(--ink-soft);
+    max-width:520px;
+    margin:0 0 30px;
+  }
+  .hero-actions{ display:flex; gap:12px; flex-wrap:wrap; }
+
+  .stack{
+    position:relative;
+    height: 360px;
+  }
+  .stack-card{
+    position:absolute;
+    width: 300px;
+    background: var(--surface);
+    border: 1px solid var(--line);
+    border-radius: 20px;
+    box-shadow: var(--shadow);
+    padding: 20px 22px;
+  }
+  .stack-card.back{ top: 8px; left: 46px; transform: rotate(-6deg); opacity: 0.75; }
+  .stack-card.mid{ top: 44px; left: 14px; transform: rotate(4deg); opacity: 0.9; }
+  .stack-card.front{ top: 84px; left: 30px; transform: rotate(-2deg); }
+  .card-title{
+    font-family:'Baloo 2', sans-serif;
+    font-weight:600;
+    font-size:0.95rem;
+    color: var(--ink);
+    margin-bottom:14px;
+  }
+  .card-row{
+    display:flex; align-items:center; gap:10px;
+    font-size:0.85rem;
+    color: var(--ink-soft);
+    padding: 7px 0;
+    border-top: 1px solid var(--surface-2);
+  }
+  .card-row:first-of-type{ border-top:none; }
+  .checkbox{
+    width:17px; height:17px;
+    border-radius:6px;
+    border: 1.6px solid var(--line);
+    flex-shrink:0;
+    display:flex; align-items:center; justify-content:center;
+  }
+  .checkbox.done{ background: var(--blue); border-color: var(--blue); }
+  .checkbox.done svg{ width:10px; height:10px; }
+  .card-row.done{ color: var(--ink); }
+  .badge-done{
+    position:absolute;
+    top:-14px; right:-14px;
+    width:46px; height:46px;
+    border-radius:50%;
+    background: var(--blue-deep);
+    display:flex; align-items:center; justify-content:center;
+    box-shadow: 0 8px 18px -6px rgba(41,80,111,0.55);
+  }
+  .badge-done svg{ width:20px; height:20px; }
+
+  .wave{ display:block; width:100%; height:70px; }
+
+  .steps-section{ background: var(--surface-2); padding: 20px 32px 76px; }
+  .steps-inner{ max-width: 1120px; margin:0 auto; }
+  .steps-inner h2{ font-size:1.5rem; font-weight:600; margin: 0 0 40px; text-align:center; }
+  .steps-track{ position:relative; }
+  .steps-connector{ position:absolute; top: 27px; left: 60px; right: 60px; height: 14px; }
+  .steps-connector svg{ width:100%; height:100%; }
+  .steps-row{ display:grid; grid-template-columns: repeat(4, 1fr); gap: 20px; position:relative; }
+  .step{ text-align:center; }
+  .step-node{
+    width:56px; height:56px;
+    border-radius:50%;
+    background: var(--surface);
+    border: 2px solid var(--blue);
+    color: var(--blue-deep);
+    font-family:'Baloo 2', sans-serif;
+    font-weight:700;
+    font-size:1.1rem;
+    display:flex; align-items:center; justify-content:center;
+    margin: 0 auto 18px;
+    position:relative;
+    z-index:2;
+  }
+  .step h3{ font-size:1rem; font-weight:600; margin: 0 0 8px; }
+  .step p{ font-size:0.88rem; line-height:1.55; color: var(--ink-soft); margin:0; max-width:220px; margin-inline:auto; }
+
+  .gallery-section{ max-width:1120px; margin:0 auto; padding: 76px 32px 90px; }
+  .section-head{ display:flex; align-items:baseline; justify-content:space-between; margin-bottom: 28px; }
+  .section-head h2{ font-size:1.5rem; font-weight:600; margin:0; }
+  .see-all{ font-size:0.9rem; font-weight:600; color: var(--blue-deep); display:inline-flex; align-items:center; gap:5px; font-family:'Inter',sans-serif; }
+  .see-all svg{ width:14px; height:14px; transition: transform .16s ease; }
+  .see-all:hover svg{ transform: translateX(3px); }
+
+  .gallery-list{
+    display:flex; flex-direction:column;
+    border: 1px solid var(--line);
+    border-radius: 20px;
+    overflow:hidden;
+    background: var(--surface);
+  }
+  .gallery-row{
+    display:flex; align-items:center; gap:16px;
+    padding: 20px 24px;
+    border-bottom: 1px solid var(--line);
+    transition: background .15s ease;
+  }
+  .gallery-row:last-child{ border-bottom:none; }
+  .gallery-row:hover{ background: var(--surface-2); }
+  .row-icon{
+    width:40px; height:40px; border-radius: 12px;
+    background: var(--blue-soft); color: var(--blue-deep);
+    display:flex; align-items:center; justify-content:center; flex-shrink:0;
+  }
+  .row-icon svg{ width:18px; height:18px; }
+  .row-main{ flex:1; min-width:0; }
+  .row-title{ font-weight:600; font-size:1rem; color:var(--ink); }
+  .row-tag{
+    display:inline-block; font-size:0.72rem; font-weight:600;
+    color: var(--blue-deep); background: var(--blue-soft);
+    padding: 2px 10px; border-radius:999px; margin-left:10px; vertical-align:middle;
+  }
+  .row-count{ font-size:0.88rem; color: var(--ink-soft); flex-shrink:0; }
+  .row-chevron{ color: var(--ink-soft); flex-shrink:0; }
+  .row-chevron svg{ width:16px; height:16px; }
+  .row-empty{
+    padding: 24px; text-align:center; color: var(--ink-soft); font-size:0.9rem;
+  }
+
+  footer{
+    text-align:center; padding: 36px 24px 54px;
+    color: var(--ink-soft); font-size:0.85rem;
+    border-top: 1px solid var(--line);
+  }
+
+  @media (max-width: 900px){
+    .hero{ grid-template-columns:1fr; }
+    .stack{ height: 300px; margin-top: 20px; }
+    .steps-row{ grid-template-columns: repeat(2, 1fr); row-gap: 40px; }
+    .steps-connector{ display:none; }
+  }
+  @media (max-width: 560px){
+    header{ padding: 22px 20px 0; }
+    .hero{ padding: 40px 20px 10px; }
+    h1{ font-size:2.1rem; }
+    .steps-section{ padding: 20px 20px 60px; }
+    .gallery-section{ padding: 60px 20px 70px; }
+    .steps-row{ grid-template-columns: 1fr; }
+    .gallery-row{ flex-wrap:wrap; }
+    .row-count{ margin-left:56px; }
+  }
+  @media (prefers-reduced-motion: reduce){ *{ transition:none !important; } }
+</style>
+</head>
+<body>
+
+<header>
+  <div class="brand">
+    <span class="brand-mark">
+      <svg viewBox="0 0 24 24" fill="none"><path d="M5 12.5L9.5 17L19 6.5" stroke="white" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/></svg>
+    </span>
+    Checklists de Estudo
+  </div>
+  <nav class="nav-actions">
+    <a href="/checklist" class="btn btn-ghost">Meu checklist</a>
+    <a href="/checklist" class="btn btn-primary">Abrir CPA Anbima</a>
+  </nav>
+</header>
+
+<div class="hero">
+  <div>
+    <span class="eyebrow"><span class="eyebrow-dot"></span>Em uso agora: CPA Anbima</span>
+    <h1>Transforme qualquer edital num checklist de estudos</h1>
+    <p class="subtext">Cada tópico ganha um checklist de progresso, uma aba de materiais de estudo e uma aba de questões — tudo no mesmo lugar, com um e-mail diário te lembrando qual é o próximo tópico.</p>
+    <div class="hero-actions">
+      <a href="/checklist" class="btn btn-primary">Abrir checklist CPA</a>
+      <a href="#galeria" class="btn btn-secondary">Ver galeria</a>
+    </div>
+  </div>
+
+  <div class="stack">
+    <div class="stack-card back">
+      <div class="card-title">3. Relacionamento com o Cliente</div>
+      <div class="card-row"><span class="checkbox"></span>Questões e revisão</div>
+    </div>
+    <div class="stack-card mid">
+      <div class="card-title">2. Produtos do Mercado Financeiro</div>
+      <div class="card-row done"><span class="checkbox done"><svg viewBox="0 0 24 24" fill="none"><path d="M5 12.5L9.5 17L19 6.5" stroke="white" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/></svg></span>Renda fixa</div>
+      <div class="card-row"><span class="checkbox"></span>Fundos de investimento</div>
+    </div>
+    <div class="stack-card front">
+      <div class="badge-done">
+        <svg viewBox="0 0 24 24" fill="none"><path d="M5 12.5L9.5 17L19 6.5" stroke="white" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/></svg>
+      </div>
+      <div class="card-title">1. Estrutura do SFN</div>
+      <div class="card-row done"><span class="checkbox done"><svg viewBox="0 0 24 24" fill="none"><path d="M5 12.5L9.5 17L19 6.5" stroke="white" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/></svg></span>Órgãos e participantes</div>
+      <div class="card-row done"><span class="checkbox done"><svg viewBox="0 0 24 24" fill="none"><path d="M5 12.5L9.5 17L19 6.5" stroke="white" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/></svg></span>Política monetária</div>
+      <div class="card-row"><span class="checkbox"></span>Matemática financeira</div>
+    </div>
+  </div>
+</div>
+
+<svg class="wave" viewBox="0 0 1440 70" preserveAspectRatio="none">
+  <path d="M0,40 C240,80 480,0 720,30 C960,60 1200,10 1440,40 L1440,70 L0,70 Z" fill="#F5F8FA"/>
+</svg>
+
+<section class="steps-section">
+  <div class="steps-inner">
+    <h2>Como funciona</h2>
+    <div class="steps-track">
+      <div class="steps-connector">
+        <svg viewBox="0 0 1000 14" preserveAspectRatio="none">
+          <path d="M0,7 Q125,-3 250,7 T500,7 T750,7 T1000,7" stroke="#C7D6E3" stroke-width="3" fill="none" stroke-dasharray="2 10" stroke-linecap="round"/>
+        </svg>
+      </div>
+      <div class="steps-row">
+        <div class="step">
+          <div class="step-node">1</div>
+          <h3>Tópicos do programa</h3>
+          <p>O edital vira uma lista de módulos, grupos e itens numerados — igual ao programa oficial.</p>
+        </div>
+        <div class="step">
+          <div class="step-node">2</div>
+          <h3>Marque o progresso</h3>
+          <p>Cada item concluído atualiza a barra do módulo e o total geral, em tempo real.</p>
+        </div>
+        <div class="step">
+          <div class="step-node">3</div>
+          <h3>Materiais e questões</h3>
+          <p>Anexe links, resumos e questões de revisão direto em cada módulo, nas abas ao lado dos tópicos.</p>
+        </div>
+        <div class="step">
+          <div class="step-node">4</div>
+          <h3>E-mail diário</h3>
+          <p>Todo dia, um e-mail te lembra qual é o próximo tópico ainda não concluído.</p>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="gallery-section" id="galeria">
+  <div class="section-head">
+    <h2>Na galeria agora</h2>
+    <a href="/checklist" class="see-all">Abrir CPA Anbima
+      <svg viewBox="0 0 24 24" fill="none"><path d="M5 12H19M19 12L13 6M19 12L13 18" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+    </a>
+  </div>
+  <div class="gallery-list">
+    <a href="/checklist" class="gallery-row">
+      <div class="row-icon">
+        <svg viewBox="0 0 24 24" fill="none"><path d="M4 6H20M4 12H14M4 18H17" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg>
+      </div>
+      <div class="row-main">
+        <span class="row-title">CPA Anbima</span>
+        <span class="row-tag">Certificação</span>
+      </div>
+      <div class="row-count">{{ total_topics }} tópicos</div>
+      <div class="row-chevron">
+        <svg viewBox="0 0 24 24" fill="none"><path d="M9 6L15 12L9 18" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+      </div>
+    </a>
+    <div class="row-empty">Envio de novos editais (PDF/DOCX) ainda não está automatizado — por enquanto, cada checklist novo é montado manualmente.</div>
+  </div>
+</section>
+
+<footer>
+  Checklists de Estudo · progresso salvo no servidor · e-mail diário do próximo tópico
+</footer>
+
+</body>
+</html>
